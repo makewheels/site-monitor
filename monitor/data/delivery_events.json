@@ -1939,5 +1939,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "fc9d10ae-b3ef-4801-af18-5295951e8092",
+    "batch_id": "e84fe9ba-5830-45b2-8b08-b9770d2fde6e",
+    "delivered_at": "2026-12-02T05:30:46+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-02-3d288bc55e",
+    "report_date": "2026-12-02",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

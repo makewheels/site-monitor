@@ -43221,5 +43221,106 @@
     "date": "2026-12-01",
     "created_at": "2026-12-01T05:30:47",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-02 今日 trending 共 5 个项目: elementalsouls/Claude-BugHunter 漏洞挖掘与红队技能包，内置...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-02\n\n今日 trending 共 5 个项目:\n\n**elementalsouls/Claude-BugHunter**\n  漏洞挖掘与红队技能包，内置大量技巧和报告模式\n  🔗 https://github.com/elementalsouls/Claude-BugHunter\n\n---\n**obra/superpowers**\n  一套好用的智能体技能框架和软件开发方法论\n  🔗 https://github.com/obra/superpowers\n\n---\n**HKUDS/CLI-Anything**\n  让所有软件都变成智能体原生，方便命令行调用\n  🔗 https://github.com/HKUDS/CLI-Anything\n\n---\n**jingyaogong/minimind**\n  两小时从零训出64M大模型，轻量又好玩\n  🔗 https://github.com/jingyaogong/minimind\n\n---\n**cursor/plugins**\n  插件规范加官方插件合集，方便扩展编辑器功能\n  🔗 https://github.com/cursor/plugins",
+    "links": [
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "title": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "title": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "title": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "title": "elementalsouls/Claude-BugHunter",
+        "summary": "漏洞挖掘与红队技能包，内置大量技巧和报告模式。",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "intro_url": "",
+        "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "project_intro": {}
+      },
+      {
+        "full_name": "obra/superpowers",
+        "title": "obra/superpowers",
+        "summary": "一套好用的智能体技能框架和软件开发方法论。",
+        "url": "https://github.com/obra/superpowers",
+        "intro_url": "",
+        "source_url": "https://github.com/obra/superpowers",
+        "project_intro": {}
+      },
+      {
+        "full_name": "HKUDS/CLI-Anything",
+        "title": "HKUDS/CLI-Anything",
+        "summary": "让所有软件都变成智能体原生，方便命令行调用。",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "intro_url": "",
+        "source_url": "https://github.com/HKUDS/CLI-Anything",
+        "project_intro": {}
+      },
+      {
+        "full_name": "jingyaogong/minimind",
+        "title": "jingyaogong/minimind",
+        "summary": "两小时从零训出64M大模型，轻量又好玩。",
+        "url": "https://github.com/jingyaogong/minimind",
+        "intro_url": "",
+        "source_url": "https://github.com/jingyaogong/minimind",
+        "project_intro": {}
+      },
+      {
+        "full_name": "cursor/plugins",
+        "title": "cursor/plugins",
+        "summary": "插件规范加官方插件合集，方便扩展编辑器功能。",
+        "url": "https://github.com/cursor/plugins",
+        "intro_url": "",
+        "source_url": "https://github.com/cursor/plugins",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-02-3d288bc55e",
+    "item_id": "2026-12-02-3d288bc55e:github_trending",
+    "date": "2026-12-02",
+    "created_at": "2026-12-02T05:30:44",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-02 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-02 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-02-3d288bc55e",
+    "item_id": "2026-12-02-3d288bc55e:anthropic_engineering",
+    "date": "2026-12-02",
+    "created_at": "2026-12-02T05:30:44",
+    "entry_count": 0
   }
 ]
