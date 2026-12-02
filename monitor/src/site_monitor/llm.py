@@ -49,6 +49,15 @@ _PRESETS: dict[str, dict[str, Any]] = {
         "model_envs": ("DEEPSEEK_LLM_MODEL",),
         "default_model": "deepseek-chat",
     },
+    # 阿里云百炼 Token Plan：包月订阅按 Credits 抵扣，专用 key 形如 sk-sp-
+    # 与 DashScope 按量 key（sk-）不同，走这个入口才不吃按量账单
+    "tokenplan": {
+        "key_envs": ("TOKEN_PLAN_API_KEY",),
+        "base_url_envs": ("TOKEN_PLAN_BASE_URL",),
+        "default_base_url": "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1",
+        "model_envs": ("TOKEN_PLAN_MODEL",),
+        "default_model": "qwen3.8-max",
+    },
 }
 
 
