@@ -72,3 +72,11 @@ def test_all_providers_failing_raises(monkeypatch):
         assert False, "should raise"
     except RuntimeError as exc:
         assert "所有 LLM provider 均失败" in str(exc)
+
+def test_tokenplan_preset_uses_plan_key_and_qwen38(monkeypatch):
+    monkeypatch.setenv("TOKEN_PLAN_API_KEY", "sk-sp-test")
+    monkeypatch.setenv("LLM_PROVIDER_ORDER", "tokenplan")
+    provs = llm.providers()
+    assert [p["name"] for p in provs] == ["tokenplan"]
+    assert provs[0]["model"] == "qwen3.8-max"
+    assert provs[0]["base_url"].startswith("https://token-plan.maas.qianwenaiapi.com")
