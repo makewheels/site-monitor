@@ -1952,5 +1952,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "a7b229bb-996e-4656-8c64-19ba77287674",
+    "batch_id": "4ebfeaa2-151c-4cef-8849-6d8ced299cd1",
+    "delivered_at": "2026-12-04T05:30:46+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-04-d0da6a2644",
+    "report_date": "2026-12-04",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 2,
+    "item_count": 3,
+    "entry_count": 6
   }
 ]

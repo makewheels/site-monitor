@@ -43423,5 +43423,133 @@
     "date": "2026-12-03",
     "created_at": "2026-12-03T05:30:52",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-04 今日 trending 共 5 个项目: elementalsouls/Claude-BugHunter 给 Claude Code...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-04\n\n今日 trending 共 5 个项目:\n\n**elementalsouls/Claude-BugHunter**\n  给 Claude Code 的漏洞挖掘与红队技能包，含大量实战报告模式。\n  🔗 https://github.com/elementalsouls/Claude-BugHunter\n\n---\n**obra/superpowers**\n  一套可落地的智能体技能框架与软件开发方法论。\n  🔗 https://github.com/obra/superpowers\n\n---\n**HKUDS/CLI-Anything**\n  让所有软件都能被智能体原生调用的命令行工具集。\n  🔗 https://github.com/HKUDS/CLI-Anything\n\n---\n**jingyaogong/minimind**\n  两小时从零训练 64M 小语言模型的极简项目。\n  🔗 https://github.com/jingyaogong/minimind\n\n---\n**cursor/plugins**\n  官方插件规范与插件集合，方便扩展编辑器能力。\n  🔗 https://github.com/cursor/plugins",
+    "links": [
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers"
+      },
+      {
+        "title": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "title": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "title": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "title": "elementalsouls/Claude-BugHunter",
+        "summary": "给 Claude Code 的漏洞挖掘与红队技能包，含大量实战报告模式。",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "intro_url": "",
+        "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "project_intro": {}
+      },
+      {
+        "full_name": "obra/superpowers",
+        "title": "obra/superpowers",
+        "summary": "一套可落地的智能体技能框架与软件开发方法论。",
+        "url": "https://github.com/obra/superpowers",
+        "intro_url": "",
+        "source_url": "https://github.com/obra/superpowers",
+        "project_intro": {}
+      },
+      {
+        "full_name": "HKUDS/CLI-Anything",
+        "title": "HKUDS/CLI-Anything",
+        "summary": "让所有软件都能被智能体原生调用的命令行工具集。",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "intro_url": "",
+        "source_url": "https://github.com/HKUDS/CLI-Anything",
+        "project_intro": {}
+      },
+      {
+        "full_name": "jingyaogong/minimind",
+        "title": "jingyaogong/minimind",
+        "summary": "两小时从零训练 64M 小语言模型的极简项目。",
+        "url": "https://github.com/jingyaogong/minimind",
+        "intro_url": "",
+        "source_url": "https://github.com/jingyaogong/minimind",
+        "project_intro": {}
+      },
+      {
+        "full_name": "cursor/plugins",
+        "title": "cursor/plugins",
+        "summary": "官方插件规范与插件集合，方便扩展编辑器能力。",
+        "url": "https://github.com/cursor/plugins",
+        "intro_url": "",
+        "source_url": "https://github.com/cursor/plugins",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-04-d0da6a2644",
+    "item_id": "2026-12-04-d0da6a2644:github_trending",
+    "date": "2026-12-04",
+    "created_at": "2026-12-04T05:30:42",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-04 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-04 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-04-d0da6a2644",
+    "item_id": "2026-12-04-d0da6a2644:anthropic_engineering",
+    "date": "2026-12-04",
+    "created_at": "2026-12-04T05:30:42",
+    "entry_count": 0
+  },
+  {
+    "topic": "geekbang_ai_courses",
+    "topic_name": "极客时间人工智能体系课",
+    "title": "极客时间人工智能体系课",
+    "summary": "极客时间人工智能体系课 发现 1 门新课 [智能语音 Agent 开发实战](https://time.geekbang.org/column/intro/101222501)",
+    "body": "## 极客时间人工智能体系课\n发现 1 门新课\n\n- [智能语音 Agent 开发实战](https://time.geekbang.org/column/intro/101222501)",
+    "links": [
+      {
+        "title": "智能语音 Agent 开发实战",
+        "url": "https://time.geekbang.org/column/intro/101222501"
+      }
+    ],
+    "entries": [
+      {
+        "title": "智能语音 Agent 开发实战",
+        "url": "https://time.geekbang.org/column/intro/101222501"
+      }
+    ],
+    "status": "content",
+    "color": "#de6512",
+    "order": 30,
+    "report_id": "2026-12-04-d0da6a2644",
+    "item_id": "2026-12-04-d0da6a2644:geekbang_ai_courses",
+    "date": "2026-12-04",
+    "created_at": "2026-12-04T05:30:42",
+    "entry_count": 1
   }
 ]
