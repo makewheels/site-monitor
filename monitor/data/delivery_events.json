@@ -1978,5 +1978,18 @@
     "message_count": 1,
     "item_count": 1,
     "entry_count": 10
+  },
+  {
+    "event_id": "8e7000b5-572e-406a-87ad-a606a70038a2",
+    "batch_id": "915c7e03-008a-4fa8-a8a9-c9ba7206e595",
+    "delivered_at": "2026-12-06T05:31:27+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-06-cc4cd175ab",
+    "report_date": "2026-12-06",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

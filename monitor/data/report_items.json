@@ -43669,5 +43669,106 @@
     "date": "2026-12-05",
     "created_at": "2026-12-05T10:55:52",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-06 发现 3 个新项目（共 5 个项目）: 🆕 Infisical/infisical 开源平台，统一保护密钥、证书、权限和智能体。 🔗...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-06\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 Infisical/infisical**\n  开源平台，统一保护密钥、证书、权限和智能体。\n  🔗 https://github.com/Infisical/infisical\n\n---\n**🆕 jundot/omlx**\n  苹果芯片菜单栏跑大模型，支持连续批处理和固态缓存。\n  🔗 https://github.com/jundot/omlx\n\n---\n**🆕 unslothai/unsloth**\n  本地跑、训练大模型和扩散模型，支持多种格式。\n  🔗 https://github.com/unslothai/unsloth\n\n---\n**mattpocock/skills**\n  真实工程师用的技能集，来自作者的智能体目录。\n  🔗 https://github.com/mattpocock/skills\n\n---\n**bitcoin/bitcoin**\n  比特币核心开发树，负责集成和暂存代码。\n  🔗 https://github.com/bitcoin/bitcoin",
+    "links": [
+      {
+        "title": "Infisical/infisical",
+        "url": "https://github.com/Infisical/infisical"
+      },
+      {
+        "title": "jundot/omlx",
+        "url": "https://github.com/jundot/omlx"
+      },
+      {
+        "title": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth"
+      },
+      {
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "title": "bitcoin/bitcoin",
+        "url": "https://github.com/bitcoin/bitcoin"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "Infisical/infisical",
+        "title": "Infisical/infisical",
+        "summary": "开源平台，统一保护密钥、证书、权限和智能体。",
+        "url": "https://github.com/Infisical/infisical",
+        "intro_url": "",
+        "source_url": "https://github.com/Infisical/infisical",
+        "project_intro": {}
+      },
+      {
+        "full_name": "jundot/omlx",
+        "title": "jundot/omlx",
+        "summary": "苹果芯片菜单栏跑大模型，支持连续批处理和固态缓存。",
+        "url": "https://github.com/jundot/omlx",
+        "intro_url": "",
+        "source_url": "https://github.com/jundot/omlx",
+        "project_intro": {}
+      },
+      {
+        "full_name": "unslothai/unsloth",
+        "title": "unslothai/unsloth",
+        "summary": "本地跑、训练大模型和扩散模型，支持多种格式。",
+        "url": "https://github.com/unslothai/unsloth",
+        "intro_url": "",
+        "source_url": "https://github.com/unslothai/unsloth",
+        "project_intro": {}
+      },
+      {
+        "full_name": "mattpocock/skills",
+        "title": "mattpocock/skills",
+        "summary": "真实工程师用的技能集，来自作者的智能体目录。",
+        "url": "https://github.com/mattpocock/skills",
+        "intro_url": "",
+        "source_url": "https://github.com/mattpocock/skills",
+        "project_intro": {}
+      },
+      {
+        "full_name": "bitcoin/bitcoin",
+        "title": "bitcoin/bitcoin",
+        "summary": "比特币核心开发树，负责集成和暂存代码。",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "intro_url": "",
+        "source_url": "https://github.com/bitcoin/bitcoin",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-06-cc4cd175ab",
+    "item_id": "2026-12-06-cc4cd175ab:github_trending",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T05:31:25",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-06 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-06 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-06-cc4cd175ab",
+    "item_id": "2026-12-06-cc4cd175ab:anthropic_engineering",
+    "date": "2026-12-06",
+    "created_at": "2026-12-06T05:31:25",
+    "entry_count": 0
   }
 ]
