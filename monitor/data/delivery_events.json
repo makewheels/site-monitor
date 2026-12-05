@@ -1965,5 +1965,18 @@
     "message_count": 2,
     "item_count": 3,
     "entry_count": 6
+  },
+  {
+    "event_id": "5faa5ddd-901e-493f-b5a6-ad25d100dd55",
+    "batch_id": "17adbacd-9928-46ca-a686-cebd36684a63",
+    "delivered_at": "2026-12-05T09:00:48+08:00",
+    "source": "weekly_trending",
+    "report_id": "weekly-2026-W49",
+    "report_date": "2026-12-05",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 1,
+    "entry_count": 10
   }
 ]
