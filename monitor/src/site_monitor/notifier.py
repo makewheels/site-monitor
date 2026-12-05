@@ -94,8 +94,8 @@ def format_notification(notification):
         history = get_trending_history()
         new_projects = []
         
-        lines = [f"🔥 **GitHub Trending** ({date})\n"]
-        lines.append("今日 Top 5 热门项目：\n")
+        lines = [f"**GitHub Trending · {date}**\n"]
+        lines.append("\n")
         
         for i, article in enumerate(top5, 1):
             title = article['title']

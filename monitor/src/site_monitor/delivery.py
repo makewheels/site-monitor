@@ -389,9 +389,11 @@ def _build_feishu_cards(payload: dict[str, Any], max_chars: int) -> list[dict[st
     for group_index, group in enumerate(groups, 1):
         first_item = group[0][0]
         entries = first_item.get("entries") or []
-        if group_index == 1 and str(first_item.get("topic", "")).startswith("github_trending"):
-            period = "本周" if first_item.get("topic") == "github_trending_weekly" else "今日"
-            title = f"🔥 {period} GitHub Trending · {len(entries)} 个项目"
+        is_trending = group_index == 1 and str(first_item.get("topic", "")).startswith("github_trending")
+        if is_trending:
+            # 标题只要「GitHub Trending + 日期」，不要 emoji，也不要日期重复出现在正文上方
+            weekly = "（本周）" if first_item.get("topic") == "github_trending_weekly" else ""
+            title = f"GitHub Trending{weekly} · {payload.get('date', '')}"
             template = "green"
         else:
             title = f"AI 早报 · {payload.get('date', '')}"
@@ -399,8 +401,9 @@ def _build_feishu_cards(payload: dict[str, Any], max_chars: int) -> list[dict[st
         if len(groups) > 1:
             title += f" ({group_index}/{len(groups)})"
 
-        elements: list[dict[str, Any]] = [
-            {
+        elements: list[dict[str, Any]] = []
+        if not is_trending:
+            elements.append({
                 "tag": "note",
                 "elements": [
                     {
@@ -408,8 +411,7 @@ def _build_feishu_cards(payload: dict[str, Any], max_chars: int) -> list[dict[st
                         "content": f"AI 早报 · {payload.get('date', '')}",
                     }
                 ],
-            }
-        ]
+            })
         for block_index, (_, block) in enumerate(group):
             if block_index:
                 elements.append({"tag": "hr"})

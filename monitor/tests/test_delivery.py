@@ -194,7 +194,7 @@ def test_feishu_structured_card_uses_trending_header_and_visible_urls(monkeypatc
 
     assert result["message_count"] == 1
     card = json.loads(calls[1]["content"])
-    assert card["header"]["title"]["content"] == "🔥 今日 GitHub Trending · 1 个项目"
+    assert card["header"]["title"]["content"] == "GitHub Trending · 2026-07-10"
     markdown = "\n".join(
         element.get("content", "")
         for element in card["elements"]
