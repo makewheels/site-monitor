@@ -431,14 +431,11 @@ def main():
 
     today = datetime.now().strftime("%Y-%m-%d")
 
-    # 每天必报一次，不论新旧
-    # 如果今天还没报过，或者今天已经报过但有新变化，就写 pending
     report_today_already = (last_report_date == today)
     has_new = bool(set(current_names) - last_repos)
 
-    # 每天检查，但只有榜单发生变化（新项目进榜）才产出内容，避免天天重复同一批项目。
-    should_report = has_new or not last_repos
-    _ = report_today_already  # 保留变量语义，便于以后恢复「每天必报」
+    # 每天必报一条：今天还没报过就写 pending；今天报过且榜单没变化就不再重复。
+    should_report = (not report_today_already) or has_new
 
     state["last_repos"] = current_names
     state["last_check"] = datetime.now().isoformat()
@@ -461,7 +458,7 @@ def main():
                 new_names = set(current_names) - last_repos
                 f.write(f"发现 {len(new_names)} 个新项目（共 {len(repos)} 个项目）:\n\n")
             else:
-                f.write(f"今日 trending 共 {len(repos)} 个项目:\n\n")
+                f.write(f"今日 trending 共 {len(repos)} 个项目（无新增）:\n\n")
 
             project_blocks = []
             processed = apply_postprocessors("github_trending", {"repos": repos})
