@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   id-token: write
 
 concurrency:
@@ -46,3 +46,13 @@ jobs:
         env:
           CODEX_RESET_CHAT_ID: ${{ vars.CODEX_RESET_CHAT_ID }}
         run: uv run python codex_reset.py
+
+      - name: 提交去重状态
+        run: |
+          if [[ -n "$(git status --porcelain data/codex-reset-state.json monitor/data/codex-reset-state.json 2>/dev/null)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/codex-reset-state.json monitor/data/codex-reset-state.json 2>/dev/null || true
+            git commit -m "chore: 更新 Codex 重置推送状态" || true
+            git push || true
+          fi

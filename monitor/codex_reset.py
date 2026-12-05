@@ -9,7 +9,7 @@
   CODEX_RESET_FEED        覆盖默认 RSS 地址
   CODEX_RESET_CHAT_ID     推送的飞书群（默认读 FEISHU_CHAT_ID）
   FEISHU_APP_ID / FEISHU_APP_SECRET  飞书自建应用凭据
-  CODEX_RESET_WINDOW_HOURS  时间窗口，默认 3
+  CODEX_RESET_STATE        去重状态文件（默认 data/codex-reset-state.json）
   CODEX_RESET_DRY_RUN=1   只打印不发送
 """
 
@@ -28,11 +28,24 @@ DEFAULT_FEED = "https://aiidelist.com/codex-reset.xml"
 FEISHU_BASE = os.getenv("FEISHU_BASE_URL", "https://open.feishu.cn").rstrip("/")
 
 
-def window_hours() -> float:
+STATE_PATH = os.getenv("CODEX_RESET_STATE", "data/codex-reset-state.json")
+
+
+def load_state() -> set[str]:
+    """已经推送过的条目 id，避免重复发；不看时间窗，晚到的公告也能补发。"""
     try:
-        return float(os.getenv("CODEX_RESET_WINDOW_HOURS", "3"))
-    except ValueError:
-        return 3.0
+        with open(STATE_PATH, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return set(data.get("seen") or [])
+    except (OSError, ValueError):
+        return set()
+
+
+def save_state(seen: set[str]) -> None:
+    import pathlib
+    path = pathlib.Path(STATE_PATH)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"seen": sorted(seen)[-200:]}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def fetch_items(feed_url: str) -> list[dict]:
@@ -55,6 +68,7 @@ def fetch_items(feed_url: str) -> list[dict]:
         if published.tzinfo is None:
             published = published.replace(tzinfo=timezone.utc)
         items.append({
+            "id": entry.get("id") or entry.get("link") or title,
             "title": title,
             "link": entry.get("link") or "",
             "summary": (entry.get("summary") or "").strip(),
@@ -112,16 +126,16 @@ def send_card(token: str, chat_id: str, card: dict) -> dict:
 
 def main() -> int:
     feed_url = os.getenv("CODEX_RESET_FEED", DEFAULT_FEED)
-    hours = window_hours()
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
-    fresh = [item for item in fetch_items(feed_url) if item["published"] >= cutoff]
-    print(f"窗口 {hours}h 内的 Codex 条目：{len(fresh)} 条")
+    seen = load_state()
+    items = fetch_items(feed_url)
+    fresh = [item for item in items if item["id"] not in seen]
+    print(f"RSS 共 {len(items)} 条，未推送 {len(fresh)} 条")
     if not fresh:
         return 0
 
     chat_id = os.getenv("CODEX_RESET_CHAT_ID") or os.getenv("FEISHU_CHAT_ID", "")
-    app_id = os.getenv("FEISHU_APP_ID", "")
-    app_secret = os.getenv("FEISHU_APP_SECRET", "")
+    app_id = os.getenv("CODEX_RESET_APP_ID") or os.getenv("FEISHU_APP_ID", "")
+    app_secret = os.getenv("CODEX_RESET_APP_SECRET") or os.getenv("FEISHU_APP_SECRET", "")
     if not (chat_id and app_id and app_secret):
         print("缺少飞书配置，跳过推送")
         return 0
@@ -137,6 +151,8 @@ def main() -> int:
         print(f"推送 {item['title'][:40]} → code={result.get('code')} msg={result.get('msg')}")
         if result.get("code") != 0:
             return 1
+        seen.add(item["id"])
+        save_state(seen)
     return 0
 
 
