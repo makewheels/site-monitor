@@ -115,11 +115,10 @@ def build_report():
     return build_report_payload()["full_text"]
 
 def daily_delivery_payload(payload):
-    report_date = date.fromisoformat(payload["date"])
-    if (report_date - TRENDING_PUSH_START).days % 2 == 0:
-        return payload
-
-    items = [item for item in payload["items"] if item["topic"] != "github_trending"]
+    # 每天检查趋势；有没有内容由 check_github_trending 决定（只在榜单有变化时产出），
+    # 所以这里不再按单双日过滤，也不会重复推送同一批项目。
+    _ = date.fromisoformat(payload["date"])  # 保留日期解析，坏日期仍然报错
+    items = list(payload["items"])
     if not any(item["status"] != "no_update" for item in items):
         return None
 

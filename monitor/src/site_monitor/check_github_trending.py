@@ -436,7 +436,9 @@ def main():
     report_today_already = (last_report_date == today)
     has_new = bool(set(current_names) - last_repos)
 
-    should_report = (not report_today_already) or has_new
+    # 每天检查，但只有榜单发生变化（新项目进榜）才产出内容，避免天天重复同一批项目。
+    should_report = has_new or not last_repos
+    _ = report_today_already  # 保留变量语义，便于以后恢复「每天必报」
 
     state["last_repos"] = current_names
     state["last_check"] = datetime.now().isoformat()
