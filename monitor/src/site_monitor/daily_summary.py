@@ -150,7 +150,7 @@ def main():
         try:
             delivery_payload = daily_delivery_payload(payload)
             if delivery_payload is None:
-                result = {"skipped": True, "reason": "trending_off_day"}
+                result = {"skipped": True, "reason": "no_update"}
             else:
                 result = send_report(delivery_payload["full_text"], payload=delivery_payload)
             if result.get("skipped"):
