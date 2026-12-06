@@ -1991,5 +1991,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "8bf54c41-0913-4137-8fa8-6e0e94cb5f7d",
+    "batch_id": "9d5df3d2-89c9-49fd-8e25-0063a1f6891f",
+    "delivered_at": "2026-12-07T05:31:14+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-07-a456c429d4",
+    "report_date": "2026-12-07",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

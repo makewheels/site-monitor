@@ -11227,5 +11227,46 @@
     "content_item_count": 1,
     "updated_at": "2026-12-06T05:31:25",
     "created_at": "2026-12-06T05:31:25"
+  },
+  {
+    "report_id": "2026-12-07-a456c429d4",
+    "date": "2026-12-07",
+    "title": "每日 AI 监控汇总 — 2026-12-07",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-07\n\n# 🔥 GitHub Trending\n\n2026-12-07\n\n发现 2 个新项目（共 5 个项目）:\n\n**🆕 Niko1221/Strata**\n  消费级硬件一键跑大模型，支持主流芯片。\n  🔗 https://github.com/Niko1221/Strata\n\n---\n**bitcoin/bitcoin**\n  比特币核心代码的开发与集成暂存库。\n  🔗 https://github.com/bitcoin/bitcoin\n\n---\n**🆕 andrewyng/openworker**\n  用 GitHub 账号参与开发的开源项目。\n  🔗 https://github.com/andrewyng/openworker\n\n---\n**jundot/omlx**\n  苹果芯片推理服务，支持批处理与缓存加速。\n  🔗 https://github.com/jundot/omlx\n\n---\n**Infisical/infisical**\n  开源平台，管理密钥、证书、权限与智能体。\n  🔗 https://github.com/Infisical/infisical\n\n## 2026-12-07 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-07T05:31:11",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-07T05:31:11",
+    "created_at": "2026-12-07T05:31:11"
   }
 ]
