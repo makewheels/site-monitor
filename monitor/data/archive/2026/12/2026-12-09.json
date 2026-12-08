@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-09",
+ "report_id": "2026-12-09-94ec3fd4e2",
+ "created_at": "2026-12-09T05:30:58",
+ "exported_at": "2026-12-09T05:31:00+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-09\n\n# 🔥 GitHub Trending\n\n2026-12-09\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 ChromeDevTools/chrome-devtools-mcp**\n  给编码智能体用的浏览器调试工具\n  🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp\n\n---\n**🆕 helm/helm**\n  管理 Kubernetes 应用的包管理器\n  🔗 https://github.com/helm/helm\n\n---\n**RinDig/icm-architect**\n  把流程或问题变成智能体工作区\n  🔗 https://github.com/RinDig/icm-architect\n\n---\n**🆕 ruvnet/ruflo**\n  部署多智能体群并编排自动化流程\n  🔗 https://github.com/ruvnet/ruflo\n\n---\n**🆕 prettier/prettier**\n  按固定规则自动格式化代码\n  🔗 https://github.com/prettier/prettier\n\n## 2026-12-09 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-09 发现 4 个新项目（共 5 个项目）: 🆕 ChromeDevTools/chrome-devtools-mcp 给编码智能体用的浏...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-09\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 ChromeDevTools/chrome-devtools-mcp**\n  给编码智能体用的浏览器调试工具\n  🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp\n\n---\n**🆕 helm/helm**\n  管理 Kubernetes 应用的包管理器\n  🔗 https://github.com/helm/helm\n\n---\n**RinDig/icm-architect**\n  把流程或问题变成智能体工作区\n  🔗 https://github.com/RinDig/icm-architect\n\n---\n**🆕 ruvnet/ruflo**\n  部署多智能体群并编排自动化流程\n  🔗 https://github.com/ruvnet/ruflo\n\n---\n**🆕 prettier/prettier**\n  按固定规则自动格式化代码\n  🔗 https://github.com/prettier/prettier",
+   "links": [
+    {
+     "title": "ChromeDevTools/chrome-devtools-mcp",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+     "title": "helm/helm",
+     "url": "https://github.com/helm/helm"
+    },
+    {
+     "title": "RinDig/icm-architect",
+     "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+     "title": "ruvnet/ruflo",
+     "url": "https://github.com/ruvnet/ruflo"
+    },
+    {
+     "title": "prettier/prettier",
+     "url": "https://github.com/prettier/prettier"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-09 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-09 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-09T05:31:00+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}

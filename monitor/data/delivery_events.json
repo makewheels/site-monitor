@@ -2017,5 +2017,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "12dc2110-088c-40ce-ae22-c853028505ec",
+    "batch_id": "24973c27-c519-4068-8842-a80091f900e0",
+    "delivered_at": "2026-12-09T05:31:00+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-09-94ec3fd4e2",
+    "report_date": "2026-12-09",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

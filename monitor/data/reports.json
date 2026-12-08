@@ -11309,5 +11309,46 @@
     "content_item_count": 1,
     "updated_at": "2026-12-08T05:31:11",
     "created_at": "2026-12-08T05:31:11"
+  },
+  {
+    "report_id": "2026-12-09-94ec3fd4e2",
+    "date": "2026-12-09",
+    "title": "每日 AI 监控汇总 — 2026-12-09",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-09\n\n# 🔥 GitHub Trending\n\n2026-12-09\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 ChromeDevTools/chrome-devtools-mcp**\n  给编码智能体用的浏览器调试工具\n  🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp\n\n---\n**🆕 helm/helm**\n  管理 Kubernetes 应用的包管理器\n  🔗 https://github.com/helm/helm\n\n---\n**RinDig/icm-architect**\n  把流程或问题变成智能体工作区\n  🔗 https://github.com/RinDig/icm-architect\n\n---\n**🆕 ruvnet/ruflo**\n  部署多智能体群并编排自动化流程\n  🔗 https://github.com/ruvnet/ruflo\n\n---\n**🆕 prettier/prettier**\n  按固定规则自动格式化代码\n  🔗 https://github.com/prettier/prettier\n\n## 2026-12-09 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-09T05:30:58",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-09T05:30:58",
+    "created_at": "2026-12-09T05:30:58"
   }
 ]

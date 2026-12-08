@@ -1,11 +1,11 @@
 {
   "last_repos": [
+    "ChromeDevTools/chrome-devtools-mcp",
+    "helm/helm",
     "RinDig/icm-architect",
-    "Niko1221/Strata",
-    "bitcoin/bitcoin",
-    "thesysdev/openui",
-    "Infisical/infisical"
+    "ruvnet/ruflo",
+    "prettier/prettier"
   ],
-  "last_check": "2026-12-08T05:30:23.788132",
-  "last_report_date": "2026-12-08"
+  "last_check": "2026-12-09T05:30:24.853175",
+  "last_report_date": "2026-12-09"
 }

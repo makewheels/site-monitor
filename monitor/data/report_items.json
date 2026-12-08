@@ -43972,5 +43972,106 @@
     "date": "2026-12-08",
     "created_at": "2026-12-08T05:31:11",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-09 发现 4 个新项目（共 5 个项目）: 🆕 ChromeDevTools/chrome-devtools-mcp 给编码智能体用的浏...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-09\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 ChromeDevTools/chrome-devtools-mcp**\n  给编码智能体用的浏览器调试工具\n  🔗 https://github.com/ChromeDevTools/chrome-devtools-mcp\n\n---\n**🆕 helm/helm**\n  管理 Kubernetes 应用的包管理器\n  🔗 https://github.com/helm/helm\n\n---\n**RinDig/icm-architect**\n  把流程或问题变成智能体工作区\n  🔗 https://github.com/RinDig/icm-architect\n\n---\n**🆕 ruvnet/ruflo**\n  部署多智能体群并编排自动化流程\n  🔗 https://github.com/ruvnet/ruflo\n\n---\n**🆕 prettier/prettier**\n  按固定规则自动格式化代码\n  🔗 https://github.com/prettier/prettier",
+    "links": [
+      {
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      {
+        "title": "helm/helm",
+        "url": "https://github.com/helm/helm"
+      },
+      {
+        "title": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      {
+        "title": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo"
+      },
+      {
+        "title": "prettier/prettier",
+        "url": "https://github.com/prettier/prettier"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "summary": "给编码智能体用的浏览器调试工具。",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "intro_url": "",
+        "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "project_intro": {}
+      },
+      {
+        "full_name": "helm/helm",
+        "title": "helm/helm",
+        "summary": "管理 Kubernetes 应用的包管理器。",
+        "url": "https://github.com/helm/helm",
+        "intro_url": "",
+        "source_url": "https://github.com/helm/helm",
+        "project_intro": {}
+      },
+      {
+        "full_name": "RinDig/icm-architect",
+        "title": "RinDig/icm-architect",
+        "summary": "把流程或问题变成智能体工作区。",
+        "url": "https://github.com/RinDig/icm-architect",
+        "intro_url": "",
+        "source_url": "https://github.com/RinDig/icm-architect",
+        "project_intro": {}
+      },
+      {
+        "full_name": "ruvnet/ruflo",
+        "title": "ruvnet/ruflo",
+        "summary": "部署多智能体群并编排自动化流程。",
+        "url": "https://github.com/ruvnet/ruflo",
+        "intro_url": "",
+        "source_url": "https://github.com/ruvnet/ruflo",
+        "project_intro": {}
+      },
+      {
+        "full_name": "prettier/prettier",
+        "title": "prettier/prettier",
+        "summary": "按固定规则自动格式化代码。",
+        "url": "https://github.com/prettier/prettier",
+        "intro_url": "",
+        "source_url": "https://github.com/prettier/prettier",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-09-94ec3fd4e2",
+    "item_id": "2026-12-09-94ec3fd4e2:github_trending",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T05:30:58",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-09 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-09 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-09-94ec3fd4e2",
+    "item_id": "2026-12-09-94ec3fd4e2:anthropic_engineering",
+    "date": "2026-12-09",
+    "created_at": "2026-12-09T05:30:58",
+    "entry_count": 0
   }
 ]
