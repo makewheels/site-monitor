@@ -1,11 +1,11 @@
 {
   "last_repos": [
-    "ChromeDevTools/chrome-devtools-mcp",
-    "helm/helm",
-    "RinDig/icm-architect",
-    "ruvnet/ruflo",
-    "prettier/prettier"
+    "magnitudedev/magnitude",
+    "BitterSecurity/Decepticon",
+    "unslothai/unsloth",
+    "hindsightai/hindsight",
+    "ruvnet/ruflo"
   ],
-  "last_check": "2026-12-09T05:30:24.853175",
-  "last_report_date": "2026-12-09"
+  "last_check": "2026-12-10T05:30:25.971023",
+  "last_report_date": "2026-12-10"
 }

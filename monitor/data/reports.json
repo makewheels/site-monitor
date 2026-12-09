@@ -11350,5 +11350,46 @@
     "content_item_count": 1,
     "updated_at": "2026-12-09T05:30:58",
     "created_at": "2026-12-09T05:30:58"
+  },
+  {
+    "report_id": "2026-12-10-08e4ae5730",
+    "date": "2026-12-10",
+    "title": "每日 AI 监控汇总 — 2026-12-10",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-10\n\n# 🔥 GitHub Trending\n\n2026-12-10\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 magnitudedev/magnitude**\n  普通电脑也能跑大模型，跨显卡、内存、硬盘推理\n  🔗 https://github.com/magnitudedev/magnitude\n\n---\n**🆕 BitterSecurity/Decepticon**\n  红队可用的自动渗透黑客智能体\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**🆕 unslothai/unsloth**\n  本地跑和练大模型、扩散模型，支持不少格式\n  🔗 https://github.com/unslothai/unsloth\n\n---\n**🆕 hindsightai/hindsight**\n  给智能体装上会学习的记忆\n  🔗 https://github.com/hindsightai/hindsight\n\n---\n**ruvnet/ruflo**\n  部署多智能体群，协作干活并做对话系统\n  🔗 https://github.com/ruvnet/ruflo\n\n## 2026-12-10 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-10T05:31:08",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-10T05:31:08",
+    "created_at": "2026-12-10T05:31:08"
   }
 ]
