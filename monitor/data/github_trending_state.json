@@ -1,11 +1,11 @@
 {
   "last_repos": [
+    "langbot-app/LangBot",
     "magnitudedev/magnitude",
-    "BitterSecurity/Decepticon",
-    "unslothai/unsloth",
-    "hindsightai/hindsight",
-    "ruvnet/ruflo"
+    "mksglu/context-mode",
+    "forcedotcom/sf-skills",
+    "NousResearch/hermes-agent"
   ],
-  "last_check": "2026-12-10T05:30:25.971023",
-  "last_report_date": "2026-12-10"
+  "last_check": "2026-12-11T05:30:23.446378",
+  "last_report_date": "2026-12-11"
 }

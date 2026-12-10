@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-11",
+ "report_id": "2026-12-11-38e5b813b7",
+ "created_at": "2026-12-11T05:31:04",
+ "exported_at": "2026-12-11T05:31:06+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-11\n\n# 🔥 GitHub Trending\n\n2026-12-11\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 langbot-app/LangBot**\n  让 AI 在聊天里干活，支持工作流和知识库。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**magnitudedev/magnitude**\n  开源推理引擎，让模型在普通电脑混合硬件上跑。\n  🔗 https://github.com/magnitudedev/magnitude\n\n---\n**🆕 mksglu/context-mode**\n  本地插件，给编码智能体精简工具输出上下文。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 forcedotcom/sf-skills**\n  Salesforce 智能体技能库，适配多种 AI 工具。\n  🔗 https://github.com/forcedotcom/sf-skills\n\n---\n**🆕 NousResearch/hermes-agent**\n  会随你使用不断成长的智能体。\n  🔗 https://github.com/NousResearch/hermes-agent\n\n## 2026-12-11 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-11 发现 4 个新项目（共 5 个项目）: 🆕 langbot-app/LangBot 让 AI 在聊天里干活，支持工作流和知识库。 🔗...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-11\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 langbot-app/LangBot**\n  让 AI 在聊天里干活，支持工作流和知识库。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**magnitudedev/magnitude**\n  开源推理引擎，让模型在普通电脑混合硬件上跑。\n  🔗 https://github.com/magnitudedev/magnitude\n\n---\n**🆕 mksglu/context-mode**\n  本地插件，给编码智能体精简工具输出上下文。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 forcedotcom/sf-skills**\n  Salesforce 智能体技能库，适配多种 AI 工具。\n  🔗 https://github.com/forcedotcom/sf-skills\n\n---\n**🆕 NousResearch/hermes-agent**\n  会随你使用不断成长的智能体。\n  🔗 https://github.com/NousResearch/hermes-agent",
+   "links": [
+    {
+     "title": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+     "title": "magnitudedev/magnitude",
+     "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+     "title": "forcedotcom/sf-skills",
+     "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+     "title": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-11 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-11 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-11T05:31:06+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
