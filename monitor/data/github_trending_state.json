@@ -1,11 +1,11 @@
 {
   "last_repos": [
-    "langbot-app/LangBot",
-    "magnitudedev/magnitude",
     "mksglu/context-mode",
-    "forcedotcom/sf-skills",
-    "NousResearch/hermes-agent"
+    "cloudflare/security-audit-skill",
+    "langbot-app/LangBot",
+    "koala73/worldmonitor",
+    "KKKKhazix/khazix-skills"
   ],
-  "last_check": "2026-12-11T05:30:23.446378",
-  "last_report_date": "2026-12-11"
+  "last_check": "2026-12-12T05:30:24.623086",
+  "last_report_date": "2026-12-12"
 }

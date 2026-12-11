@@ -44275,5 +44275,106 @@
     "date": "2026-12-11",
     "created_at": "2026-12-11T05:31:04",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-12 发现 3 个新项目（共 5 个项目）: mksglu/context-mode 本地插件，把工具输出移出上下文，支持沙盒搜索。 🔗...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-12\n\n发现 3 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  本地插件，把工具输出移出上下文，支持沙盒搜索。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 cloudflare/security-audit-skill**\n  给编码代理用的多阶段安全审计技能，结果可验证可读。\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**langbot-app/LangBot**\n  在聊天平台运行 AI 智能体，支持工作流、知识库和插件。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时全球情报面板，用 API 和 MCP 看局势市场。\n  🔗 https://github.com/koala73/worldmonitor\n\n---\n**🆕 KKKKhazix/khazix-skills**\n  开源 AI 技能合集，涵盖多模型协作等多种代理能力。\n  🔗 https://github.com/KKKKhazix/khazix-skills",
+    "links": [
+      {
+        "title": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "title": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      {
+        "title": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      {
+        "title": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor"
+      },
+      {
+        "title": "KKKKhazix/khazix-skills",
+        "url": "https://github.com/KKKKhazix/khazix-skills"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "mksglu/context-mode",
+        "title": "mksglu/context-mode",
+        "summary": "本地插件，把工具输出移出上下文，支持沙盒搜索。",
+        "url": "https://github.com/mksglu/context-mode",
+        "intro_url": "",
+        "source_url": "https://github.com/mksglu/context-mode",
+        "project_intro": {}
+      },
+      {
+        "full_name": "cloudflare/security-audit-skill",
+        "title": "cloudflare/security-audit-skill",
+        "summary": "给编码代理用的多阶段安全审计技能，结果可验证可读。",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "intro_url": "",
+        "source_url": "https://github.com/cloudflare/security-audit-skill",
+        "project_intro": {}
+      },
+      {
+        "full_name": "langbot-app/LangBot",
+        "title": "langbot-app/LangBot",
+        "summary": "在聊天平台运行 AI 智能体，支持工作流、知识库和插件。",
+        "url": "https://github.com/langbot-app/LangBot",
+        "intro_url": "",
+        "source_url": "https://github.com/langbot-app/LangBot",
+        "project_intro": {}
+      },
+      {
+        "full_name": "koala73/worldmonitor",
+        "title": "koala73/worldmonitor",
+        "summary": "开源实时全球情报面板，用 API 和 MCP 看局势市场。",
+        "url": "https://github.com/koala73/worldmonitor",
+        "intro_url": "",
+        "source_url": "https://github.com/koala73/worldmonitor",
+        "project_intro": {}
+      },
+      {
+        "full_name": "KKKKhazix/khazix-skills",
+        "title": "KKKKhazix/khazix-skills",
+        "summary": "开源 AI 技能合集，涵盖多模型协作等多种代理能力。",
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "intro_url": "",
+        "source_url": "https://github.com/KKKKhazix/khazix-skills",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-12-75b4e1687d",
+    "item_id": "2026-12-12-75b4e1687d:github_trending",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T05:31:21",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-12 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-12 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-12-75b4e1687d",
+    "item_id": "2026-12-12-75b4e1687d:anthropic_engineering",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T05:31:21",
+    "entry_count": 0
   }
 ]

@@ -11432,5 +11432,46 @@
     "content_item_count": 1,
     "updated_at": "2026-12-11T05:31:04",
     "created_at": "2026-12-11T05:31:04"
+  },
+  {
+    "report_id": "2026-12-12-75b4e1687d",
+    "date": "2026-12-12",
+    "title": "每日 AI 监控汇总 — 2026-12-12",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-12\n\n# 🔥 GitHub Trending\n\n2026-12-12\n\n发现 3 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  本地插件，把工具输出移出上下文，支持沙盒搜索。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 cloudflare/security-audit-skill**\n  给编码代理用的多阶段安全审计技能，结果可验证可读。\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**langbot-app/LangBot**\n  在聊天平台运行 AI 智能体，支持工作流、知识库和插件。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时全球情报面板，用 API 和 MCP 看局势市场。\n  🔗 https://github.com/koala73/worldmonitor\n\n---\n**🆕 KKKKhazix/khazix-skills**\n  开源 AI 技能合集，涵盖多模型协作等多种代理能力。\n  🔗 https://github.com/KKKKhazix/khazix-skills\n\n## 2026-12-12 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-12T05:31:21",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-12T05:31:21",
+    "created_at": "2026-12-12T05:31:21"
   }
 ]

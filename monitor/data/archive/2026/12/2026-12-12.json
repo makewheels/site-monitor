@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-12",
+ "report_id": "2026-12-12-75b4e1687d",
+ "created_at": "2026-12-12T05:31:21",
+ "exported_at": "2026-12-12T05:31:24+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-12\n\n# 🔥 GitHub Trending\n\n2026-12-12\n\n发现 3 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  本地插件，把工具输出移出上下文，支持沙盒搜索。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 cloudflare/security-audit-skill**\n  给编码代理用的多阶段安全审计技能，结果可验证可读。\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**langbot-app/LangBot**\n  在聊天平台运行 AI 智能体，支持工作流、知识库和插件。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时全球情报面板，用 API 和 MCP 看局势市场。\n  🔗 https://github.com/koala73/worldmonitor\n\n---\n**🆕 KKKKhazix/khazix-skills**\n  开源 AI 技能合集，涵盖多模型协作等多种代理能力。\n  🔗 https://github.com/KKKKhazix/khazix-skills\n\n## 2026-12-12 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-12 发现 3 个新项目（共 5 个项目）: mksglu/context-mode 本地插件，把工具输出移出上下文，支持沙盒搜索。 🔗...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-12\n\n发现 3 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  本地插件，把工具输出移出上下文，支持沙盒搜索。\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 cloudflare/security-audit-skill**\n  给编码代理用的多阶段安全审计技能，结果可验证可读。\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**langbot-app/LangBot**\n  在聊天平台运行 AI 智能体，支持工作流、知识库和插件。\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时全球情报面板，用 API 和 MCP 看局势市场。\n  🔗 https://github.com/koala73/worldmonitor\n\n---\n**🆕 KKKKhazix/khazix-skills**\n  开源 AI 技能合集，涵盖多模型协作等多种代理能力。\n  🔗 https://github.com/KKKKhazix/khazix-skills",
+   "links": [
+    {
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+     "title": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+     "title": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+     "title": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+     "title": "KKKKhazix/khazix-skills",
+     "url": "https://github.com/KKKKhazix/khazix-skills"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-12 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-12 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-12T05:31:24+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
