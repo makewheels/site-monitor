@@ -11473,5 +11473,46 @@
     "content_item_count": 1,
     "updated_at": "2026-12-12T05:31:21",
     "created_at": "2026-12-12T05:31:21"
+  },
+  {
+    "report_id": "2026-12-13-d2b288b261",
+    "date": "2026-12-13",
+    "title": "每日 AI 监控汇总 — 2026-12-13",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-13\n\n# 🔥 GitHub Trending\n\n2026-12-13\n\n发现 3 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  免费本地插件，把工具输出挡在编码助手上下文外，省下99%字节\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 zed-industries/gpui**\n  GPU 加速的开源 Rust 界面框架，兼顾即时和保留两种模式\n  🔗 https://github.com/zed-industries/gpui\n\n---\n**langbot-app/LangBot**\n  让 AI 在聊天里干活，支持工作流、知识库和插件，接入多平台\n  🔗 https://github.com/langbot-app/LangBot\n\n---\n**🆕 BaaRai/ARTEX**\n  自托管的 AI 自主渗透测试系统，模型无关且结论有证据\n  🔗 https://github.com/BaaRai/ARTEX\n\n---\n**🆕 PathOfBuildingCommunity/PathOfBuilding-PoE2**\n  流放之路2的离线构建规划工具，社区维护\n  🔗 https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2\n\n## 2026-12-13 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-13T05:32:08",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-13T05:32:08",
+    "created_at": "2026-12-13T05:32:08"
   }
 ]
