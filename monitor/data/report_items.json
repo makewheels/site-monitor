@@ -44477,5 +44477,106 @@
     "date": "2026-12-13",
     "created_at": "2026-12-13T05:32:08",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-14 发现 4 个新项目（共 5 个项目）: mksglu/context-mode Free, local 插件 that keeps...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-14\n\n发现 4 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  Free, local 插件 that keeps tool output out of your coding 智能体's context window. Sandbox、SQLite FTS5 search, 99% fewer bytes in context. Works\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 DietrichGebert/ponytail**\n  Makes your AI 智能体 think like the laziest senior dev in the room. The best code is the code you never wrote.\n  🔗 https://github.com/DietrichGebert/ponytail\n\n---\n**🆕 cloudflare/security-audit-skill**\n  coding-智能体 skill for multi-phase security audits with independently verified, machine-readable findings\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**🆕 twobirdsfly/Hentai-Park**\n  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台 adult content 客户端 for images, videos, asmr, novels、game resources\n  🔗 https://github.com/twobirdsfly/Hentai-Park\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时 global intelligence 仪表盘, REST API、MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets、countr\n  🔗 https://github.com/koala73/worldmonitor",
+    "links": [
+      {
+        "title": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode"
+      },
+      {
+        "title": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail"
+      },
+      {
+        "title": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      {
+        "title": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park"
+      },
+      {
+        "title": "koala73/worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "mksglu/context-mode",
+        "title": "mksglu/context-mode",
+        "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99…",
+        "url": "https://github.com/mksglu/context-mode",
+        "intro_url": "",
+        "source_url": "https://github.com/mksglu/context-mode",
+        "project_intro": {}
+      },
+      {
+        "full_name": "DietrichGebert/ponytail",
+        "title": "DietrichGebert/ponytail",
+        "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.。",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "intro_url": "",
+        "source_url": "https://github.com/DietrichGebert/ponytail",
+        "project_intro": {}
+      },
+      {
+        "full_name": "cloudflare/security-audit-skill",
+        "title": "cloudflare/security-audit-skill",
+        "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings。",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "intro_url": "",
+        "source_url": "https://github.com/cloudflare/security-audit-skill",
+        "project_intro": {}
+      },
+      {
+        "full_name": "twobirdsfly/Hentai-Park",
+        "title": "twobirdsfly/Hentai-Park",
+        "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos,…",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "intro_url": "",
+        "source_url": "https://github.com/twobirdsfly/Hentai-Park",
+        "project_intro": {}
+      },
+      {
+        "full_name": "koala73/worldmonitor",
+        "title": "koala73/worldmonitor",
+        "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping c…",
+        "url": "https://github.com/koala73/worldmonitor",
+        "intro_url": "",
+        "source_url": "https://github.com/koala73/worldmonitor",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-14-e7c65c70fc",
+    "item_id": "2026-12-14-e7c65c70fc:github_trending",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T05:30:32",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-14 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-14 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-14-e7c65c70fc",
+    "item_id": "2026-12-14-e7c65c70fc:anthropic_engineering",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T05:30:32",
+    "entry_count": 0
   }
 ]

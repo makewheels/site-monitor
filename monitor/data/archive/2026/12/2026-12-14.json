@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-14",
+ "report_id": "2026-12-14-e7c65c70fc",
+ "created_at": "2026-12-14T05:30:32",
+ "exported_at": "2026-12-14T05:30:34+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-14\n\n# 🔥 GitHub Trending\n\n2026-12-14\n\n发现 4 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  Free, local 插件 that keeps tool output out of your coding 智能体's context window. Sandbox、SQLite FTS5 search, 99% fewer bytes in context. Works\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 DietrichGebert/ponytail**\n  Makes your AI 智能体 think like the laziest senior dev in the room. The best code is the code you never wrote.\n  🔗 https://github.com/DietrichGebert/ponytail\n\n---\n**🆕 cloudflare/security-audit-skill**\n  coding-智能体 skill for multi-phase security audits with independently verified, machine-readable findings\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**🆕 twobirdsfly/Hentai-Park**\n  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台 adult content 客户端 for images, videos, asmr, novels、game resources\n  🔗 https://github.com/twobirdsfly/Hentai-Park\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时 global intelligence 仪表盘, REST API、MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets、countr\n  🔗 https://github.com/koala73/worldmonitor\n\n## 2026-12-14 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-14 发现 4 个新项目（共 5 个项目）: mksglu/context-mode Free, local 插件 that keeps...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-14\n\n发现 4 个新项目（共 5 个项目）:\n\n**mksglu/context-mode**\n  Free, local 插件 that keeps tool output out of your coding 智能体's context window. Sandbox、SQLite FTS5 search, 99% fewer bytes in context. Works\n  🔗 https://github.com/mksglu/context-mode\n\n---\n**🆕 DietrichGebert/ponytail**\n  Makes your AI 智能体 think like the laziest senior dev in the room. The best code is the code you never wrote.\n  🔗 https://github.com/DietrichGebert/ponytail\n\n---\n**🆕 cloudflare/security-audit-skill**\n  coding-智能体 skill for multi-phase security audits with independently verified, machine-readable findings\n  🔗 https://github.com/cloudflare/security-audit-skill\n\n---\n**🆕 twobirdsfly/Hentai-Park**\n  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台 adult content 客户端 for images, videos, asmr, novels、game resources\n  🔗 https://github.com/twobirdsfly/Hentai-Park\n\n---\n**🆕 koala73/worldmonitor**\n  开源实时 global intelligence 仪表盘, REST API、MCP 服务器 — live geopolitics, conflicts, shipping chokepoints, markets、countr\n  🔗 https://github.com/koala73/worldmonitor",
+   "links": [
+    {
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+     "title": "DietrichGebert/ponytail",
+     "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+     "title": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+     "title": "twobirdsfly/Hentai-Park",
+     "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+     "title": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-14 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-14 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-14T05:30:34+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
