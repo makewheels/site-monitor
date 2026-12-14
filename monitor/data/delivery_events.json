@@ -2108,5 +2108,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "0812f2e1-1554-4d4d-a4c3-7bd2a8599883",
+    "batch_id": "53d2a1f4-8650-4d1e-9dc4-d43876982b8d",
+    "delivered_at": "2026-12-15T05:30:35+08:00",
+    "source": "daily_summary",
+    "report_id": "2026-12-15-ff3fac589f",
+    "report_date": "2026-12-15",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

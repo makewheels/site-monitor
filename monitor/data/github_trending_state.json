@@ -1,11 +1,11 @@
 {
   "last_repos": [
+    "heygen-com/hyperframes",
     "mksglu/context-mode",
-    "DietrichGebert/ponytail",
-    "cloudflare/security-audit-skill",
-    "twobirdsfly/Hentai-Park",
-    "koala73/worldmonitor"
+    "abhinavxd/libredesk",
+    "horizon-rust/horizon",
+    "openai/skills"
   ],
-  "last_check": "2026-12-14T05:30:20.617040",
-  "last_report_date": "2026-12-14"
+  "last_check": "2026-12-15T05:30:23.967524",
+  "last_report_date": "2026-12-15"
 }
