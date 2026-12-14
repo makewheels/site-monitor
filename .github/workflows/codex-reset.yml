@@ -48,11 +48,17 @@ jobs:
         run: uv run python codex_reset.py
 
       - name: 提交去重状态
+        if: ${{ !cancelled() }}
         run: |
-          if [[ -n "$(git status --porcelain data/codex-reset-state.json monitor/data/codex-reset-state.json 2>/dev/null)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/codex-reset-state.json monitor/data/codex-reset-state.json 2>/dev/null || true
-            git commit -m "chore: 更新 Codex 重置推送状态" || true
-            git push || true
+          set -euo pipefail
+          state=data/codex-reset-state.json
+          git add -- "$state"
+          if git diff --cached --quiet -- "$state"; then
+            echo '去重状态无变化'
+            exit 0
           fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 更新 Codex 重置推送状态" -- "$state"
+          git pull --rebase origin master
+          git push origin HEAD:master
