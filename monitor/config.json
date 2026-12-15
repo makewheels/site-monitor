@@ -22,6 +22,10 @@
     }
   ],
   "monitor_sources": {
+    "claude_articles": {
+      "rss_url": "https://claude.com/resources/articles/rss.xml",
+      "article_base_url": "https://claude.com/resources/articles/"
+    },
     "geekbang_ai_courses": {
       "api_url": "https://time.geekbang.org/serv/v4/pvip/product_list",
       "catalog_url": "https://time.geekbang.org/resource?m=0&d=101&c=101&pt=1",

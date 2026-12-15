@@ -10,6 +10,7 @@ import sys
 from datetime import date, datetime
 from pathlib import Path
 
+from . import check_claude_articles as claude_articles
 from .article_enrichment import enrich_report_payload
 from .check_geekbang_courses import PENDING_IDS, TOPIC as GEEKBANG_TOPIC, acknowledge_delivery
 from .monitor_config import PROJECT_ROOT, runtime_dir, runtime_path
@@ -22,6 +23,7 @@ TRENDING_PUSH_START = date(2026, 11, 22)
 CHECK_MODULES = [
     "site_monitor.check_github_trending",
     "site_monitor.check_anthropic",
+    "site_monitor.check_claude_articles",
     "site_monitor.check_geekbang_courses",
 ]
 
@@ -158,6 +160,9 @@ def main():
             elif not result.get("success", False):
                 raise RuntimeError(f"delivery: {result}")
             else:
+                if any(item["topic"] == claude_articles.TOPIC for item in delivery_payload["items"]):
+                    claude_articles.acknowledge_delivery()
+                    store.save_monitor_state(runtime_dir("state"))
                 if any(item["topic"] == GEEKBANG_TOPIC for item in delivery_payload["items"]):
                     acknowledge_delivery()
                 print(f"\n发送成功 ({result.get('provider', '未知')})", file=sys.stderr)

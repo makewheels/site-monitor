@@ -20,6 +20,7 @@ class Topic:
 TOPICS: tuple[Topic, ...] = (
     Topic("github_trending", "GitHub Trending", "github_trending_pending.txt", "#24292f", 10),
     Topic("anthropic_engineering", "Anthropic Engineering", "anthropic_pending.txt", "#a35e24", 20),
+    Topic("claude_articles", "Claude Articles", "claude_articles_pending.txt", "#a35e24", 25),
     Topic("geekbang_ai_courses", "极客时间人工智能体系课", "geekbang_ai_courses_pending.txt", "#de6512", 30),
 )
 

@@ -10,7 +10,7 @@ Use `uv` for Python and `pnpm` for Node. Do not use pip, venv, Poetry, npm, or Y
 
 ## Monitor
 
-- The configured sources are GitHub Trending, Anthropic Engineering, and Geekbang AI curriculum courses. Do not re-add RSS feeds, blog sources, or the Codex radar without an explicit request.
+- The configured sources are GitHub Trending, Anthropic Engineering, Claude Articles (RSS titles and links only; no automatic podcasts), and Geekbang AI curriculum courses. Do not re-add RSS feeds, blog sources, or the Codex radar without an explicit request.
 - Keep feed, API, and RSSHub URLs in `monitor/config.json`.
 - Read source configuration through `site_monitor.monitor_config`; do not hardcode source URLs in collectors.
 - Keep collector code under `monitor/src/site_monitor/` and offline tests under `monitor/tests/`.
