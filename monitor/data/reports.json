@@ -11596,5 +11596,52 @@
     "content_item_count": 1,
     "updated_at": "2026-12-15T05:30:33",
     "created_at": "2026-12-15T05:30:33"
+  },
+  {
+    "report_id": "2026-12-16-3da8723f2d",
+    "date": "2026-12-16",
+    "title": "每日 AI 监控汇总 — 2026-12-16",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-16\n\n# 🔥 GitHub Trending\n\n2026-12-16\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 BitterSecurity/Decepticon**\n  Autonomous 破解智能体 for Red Team\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**heygen-com/hyperframes**\n  开源AI video editor: edit your own footage或create、remake any video with Claude Code, Codex或the free Studio 应用. 编写HTML, render\n  🔗 https://github.com/heygen-com/hyperframes\n\n---\n**🆕 NousResearch/hermes-agent**\n  智能体 that grows with you\n  🔗 https://github.com/NousResearch/hermes-agent\n\n---\n**horizon-rust/horizon**\n  Minecraft 26.3 rewritten in Rust.\n  🔗 https://github.com/horizon-rust/horizon\n\n---\n**🆕 twobirdsfly/Hentai-Park**\n  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 跨平台 adult content 客户端 for images, videos, asmr, novels、game resources\n  🔗 https://github.com/twobirdsfly/Hentai-Park\n\n## 2026-12-16 Anthropic Engineering\n\n今日无新文章\n\n[Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)",
+    "generated_at": "2026-12-16T05:30:41",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 3,
+    "content_count": 6,
+    "content_item_count": 2,
+    "updated_at": "2026-12-16T05:30:41",
+    "created_at": "2026-12-16T05:30:41"
   }
 ]
