@@ -1,11 +1,11 @@
 {
   "last_repos": [
-    "BitterSecurity/Decepticon",
+    "openai/plugins",
+    "danieldaeschle/rusty-teams",
     "heygen-com/hyperframes",
-    "NousResearch/hermes-agent",
-    "horizon-rust/horizon",
-    "twobirdsfly/Hentai-Park"
+    "shanraisshan/claude-code-best-practice",
+    "mattpocock/skills"
   ],
-  "last_check": "2026-12-16T05:30:30.436796",
-  "last_report_date": "2026-12-16"
+  "last_check": "2026-12-17T05:30:24.226271",
+  "last_report_date": "2026-12-17"
 }
