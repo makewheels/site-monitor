@@ -11690,5 +11690,52 @@
     "content_item_count": 2,
     "updated_at": "2026-12-17T05:30:34",
     "created_at": "2026-12-17T05:30:34"
+  },
+  {
+    "report_id": "2026-12-18-f84c70e200",
+    "date": "2026-12-18",
+    "title": "每日 AI 监控汇总 — 2026-12-18",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-18\n\n# 🔥 GitHub Trending\n\n2026-12-18\n\n发现 1 个新项目（共 5 个项目）:\n\n**openai/plugins**\n  OpenAI 插件\n  🔗 https://github.com/openai/plugins\n\n---\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n---\n**shanraisshan/claude-code-best-practice**\n  from vibe coding to agentic engineering - practice makes claude perfect\n  🔗 https://github.com/shanraisshan/claude-code-best-practice\n\n---\n**🆕 google-gemini/gemini-skills**\n  Skills for the Gemini API, SDK、模型/智能体 interactions\n  🔗 https://github.com/google-gemini/gemini-skills\n\n---\n**danieldaeschle/rusty-teams**\n  快速, native Microsoft Teams chat 客户端.\n  🔗 https://github.com/danieldaeschle/rusty-teams\n\n## 2026-12-18 Anthropic Engineering\n\n今日无新文章\n\n[How the Claude Code team uses Artifacts](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)\n\n[Advancing Claude for Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)\n\n[Let users sign up and connect to your plugin with their Claude account](https://claude.com/resources/articles/connect-plugins-with-claude-account)",
+    "generated_at": "2026-12-18T05:30:34",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 3,
+    "content_count": 8,
+    "content_item_count": 2,
+    "updated_at": "2026-12-18T05:30:34",
+    "created_at": "2026-12-18T05:30:34"
   }
 ]

@@ -1,11 +1,11 @@
 {
   "last_repos": [
     "openai/plugins",
-    "danieldaeschle/rusty-teams",
-    "heygen-com/hyperframes",
+    "mattpocock/skills",
     "shanraisshan/claude-code-best-practice",
-    "mattpocock/skills"
+    "google-gemini/gemini-skills",
+    "danieldaeschle/rusty-teams"
   ],
-  "last_check": "2026-12-17T05:30:24.226271",
-  "last_report_date": "2026-12-17"
+  "last_check": "2026-12-18T05:30:23.643988",
+  "last_report_date": "2026-12-18"
 }
