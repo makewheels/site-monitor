@@ -45090,5 +45090,169 @@
     "date": "2026-12-18",
     "created_at": "2026-12-18T05:30:34",
     "entry_count": 3
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-19 发现 2 个新项目（共 5 个项目）: mattpocock/skills Skills for Real Engineers. S...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-19\n\n发现 2 个新项目（共 5 个项目）:\n\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n---\n**🆕 Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**openai/plugins**\n  OpenAI 插件\n  🔗 https://github.com/openai/plugins\n\n---\n**🆕 php/php-src**\n  PHP 解释器\n  🔗 https://github.com/php/php-src\n\n---\n**google-gemini/gemini-skills**\n  Skills for the Gemini API, SDK、模型/智能体 interactions\n  🔗 https://github.com/google-gemini/gemini-skills",
+    "links": [
+      {
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "title": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "title": "openai/plugins",
+        "url": "https://github.com/openai/plugins"
+      },
+      {
+        "title": "php/php-src",
+        "url": "https://github.com/php/php-src"
+      },
+      {
+        "title": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "mattpocock/skills",
+        "title": "mattpocock/skills",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.。",
+        "url": "https://github.com/mattpocock/skills",
+        "intro_url": "",
+        "source_url": "https://github.com/mattpocock/skills",
+        "project_intro": {}
+      },
+      {
+        "full_name": "Leonxlnx/cinetic",
+        "title": "Leonxlnx/cinetic",
+        "summary": "Cinematic launch films and motion design from code, directed by your coding agent.。",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "intro_url": "",
+        "source_url": "https://github.com/Leonxlnx/cinetic",
+        "project_intro": {}
+      },
+      {
+        "full_name": "openai/plugins",
+        "title": "openai/plugins",
+        "summary": "OpenAI Plugins。",
+        "url": "https://github.com/openai/plugins",
+        "intro_url": "",
+        "source_url": "https://github.com/openai/plugins",
+        "project_intro": {}
+      },
+      {
+        "full_name": "php/php-src",
+        "title": "php/php-src",
+        "summary": "The PHP Interpreter。",
+        "url": "https://github.com/php/php-src",
+        "intro_url": "",
+        "source_url": "https://github.com/php/php-src",
+        "project_intro": {}
+      },
+      {
+        "full_name": "google-gemini/gemini-skills",
+        "title": "google-gemini/gemini-skills",
+        "summary": "Skills for the Gemini API, SDK and model/agent interactions。",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "intro_url": "",
+        "source_url": "https://github.com/google-gemini/gemini-skills",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-19-ae919e98b3",
+    "item_id": "2026-12-19-ae919e98b3:github_trending",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T05:30:50",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-19 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-19 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-19-ae919e98b3",
+    "item_id": "2026-12-19-ae919e98b3:anthropic_engineering",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T05:30:50",
+    "entry_count": 0
+  },
+  {
+    "topic": "claude_articles",
+    "topic_name": "Claude Articles",
+    "title": "Claude Articles",
+    "summary": "[Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](http...",
+    "body": "[Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)\n\n[How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models)\n\n[How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude)\n\n[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)\n\n[Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)",
+    "links": [
+      {
+        "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+        "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+      },
+      {
+        "title": "How to evaluate new models: four best practices from six teams",
+        "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+      },
+      {
+        "title": "How T-Mobile uses Claude to reimagine the customer experience",
+        "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+      },
+      {
+        "title": "The path to an AI-native SDLC: where and how to start",
+        "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+      },
+      {
+        "title": "Talk instead of type with Claude in more apps and languages",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+        "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+        "summary": "[How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models) [How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude) [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)"
+      },
+      {
+        "title": "How to evaluate new models: four best practices from six teams",
+        "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+        "summary": "[How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude) [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) [Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)"
+      },
+      {
+        "title": "How T-Mobile uses Claude to reimagine the customer experience",
+        "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+        "summary": "[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) [Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)"
+      },
+      {
+        "title": "The path to an AI-native SDLC: where and how to start",
+        "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+        "summary": "[Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)"
+      },
+      {
+        "title": "Talk instead of type with Claude in more apps and languages",
+        "url": "https://claude.com/resources/articles/talk-instead-of-type"
+      }
+    ],
+    "status": "content",
+    "color": "#a35e24",
+    "order": 25,
+    "report_id": "2026-12-19-ae919e98b3",
+    "item_id": "2026-12-19-ae919e98b3:claude_articles",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T05:30:50",
+    "entry_count": 5
   }
 ]
