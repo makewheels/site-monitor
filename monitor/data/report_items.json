@@ -45254,5 +45254,151 @@
     "date": "2026-12-19",
     "created_at": "2026-12-19T05:30:50",
     "entry_count": 5
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-20 发现 3 个新项目（共 5 个项目）: 🆕 google/GNM open ecosystem of parametric huma...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-20\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**🆕 sickn33/agentic-awesome-skills**\n  3,823+ reusable AI 智能体 skills for Claude Code, Codex, Cursor、Gemini CLI. AAS Core adds local catalog discovery, 智能体-owned selection、plan p\n  🔗 https://github.com/sickn33/agentic-awesome-skills\n\n---\n**🆕 HiveForensics-AI/knolo-core**\n  open framework AI 智能体 使用 to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mo\n  🔗 https://github.com/HiveForensics-AI/knolo-core\n\n---\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills",
+    "links": [
+      {
+        "title": "google/GNM",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "title": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "title": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills"
+      },
+      {
+        "title": "HiveForensics-AI/knolo-core",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+      },
+      {
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "google/GNM",
+        "title": "google/GNM",
+        "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.。",
+        "url": "https://github.com/google/GNM",
+        "intro_url": "",
+        "source_url": "https://github.com/google/GNM",
+        "project_intro": {}
+      },
+      {
+        "full_name": "Leonxlnx/cinetic",
+        "title": "Leonxlnx/cinetic",
+        "summary": "Cinematic launch films and motion design from code, directed by your coding agent.。",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "intro_url": "",
+        "source_url": "https://github.com/Leonxlnx/cinetic",
+        "project_intro": {}
+      },
+      {
+        "full_name": "sickn33/agentic-awesome-skills",
+        "title": "sickn33/agentic-awesome-skills",
+        "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "intro_url": "",
+        "source_url": "https://github.com/sickn33/agentic-awesome-skills",
+        "project_intro": {}
+      },
+      {
+        "full_name": "HiveForensics-AI/knolo-core",
+        "title": "HiveForensics-AI/knolo-core",
+        "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowle…",
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "intro_url": "",
+        "source_url": "https://github.com/HiveForensics-AI/knolo-core",
+        "project_intro": {}
+      },
+      {
+        "full_name": "mattpocock/skills",
+        "title": "mattpocock/skills",
+        "summary": "Skills for Real Engineers. Straight from my .agents directory.。",
+        "url": "https://github.com/mattpocock/skills",
+        "intro_url": "",
+        "source_url": "https://github.com/mattpocock/skills",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-20-c0061f34fb",
+    "item_id": "2026-12-20-c0061f34fb:github_trending",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T05:30:37",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-20 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-20 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-20-c0061f34fb",
+    "item_id": "2026-12-20-c0061f34fb:anthropic_engineering",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T05:30:37",
+    "entry_count": 0
+  },
+  {
+    "topic": "claude_articles",
+    "topic_name": "Claude Articles",
+    "title": "Claude Articles",
+    "summary": "[Seven security projects for defenders to start now](https://claude.com/resources/articles/seve...",
+    "body": "[Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)\n\n[Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)\n\n[Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)",
+    "links": [
+      {
+        "title": "Seven security projects for defenders to start now",
+        "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+      },
+      {
+        "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+        "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+      },
+      {
+        "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+        "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Seven security projects for defenders to start now",
+        "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+        "summary": "[Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)"
+      },
+      {
+        "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+        "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+        "summary": "[Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)"
+      },
+      {
+        "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+        "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+      }
+    ],
+    "status": "content",
+    "color": "#a35e24",
+    "order": 25,
+    "report_id": "2026-12-20-c0061f34fb",
+    "item_id": "2026-12-20-c0061f34fb:claude_articles",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T05:30:37",
+    "entry_count": 3
   }
 ]

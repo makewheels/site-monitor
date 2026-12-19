@@ -11784,5 +11784,52 @@
     "content_item_count": 2,
     "updated_at": "2026-12-19T05:30:50",
     "created_at": "2026-12-19T05:30:50"
+  },
+  {
+    "report_id": "2026-12-20-c0061f34fb",
+    "date": "2026-12-20",
+    "title": "每日 AI 监控汇总 — 2026-12-20",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-20\n\n# 🔥 GitHub Trending\n\n2026-12-20\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**🆕 sickn33/agentic-awesome-skills**\n  3,823+ reusable AI 智能体 skills for Claude Code, Codex, Cursor、Gemini CLI. AAS Core adds local catalog discovery, 智能体-owned selection、plan p\n  🔗 https://github.com/sickn33/agentic-awesome-skills\n\n---\n**🆕 HiveForensics-AI/knolo-core**\n  open framework AI 智能体 使用 to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mo\n  🔗 https://github.com/HiveForensics-AI/knolo-core\n\n---\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n## 2026-12-20 Anthropic Engineering\n\n今日无新文章\n\n[Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)\n\n[Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)\n\n[Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)",
+    "generated_at": "2026-12-20T05:30:37",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 3,
+    "content_count": 8,
+    "content_item_count": 2,
+    "updated_at": "2026-12-20T05:30:37",
+    "created_at": "2026-12-20T05:30:37"
   }
 ]
