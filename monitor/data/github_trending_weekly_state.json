@@ -1,16 +1,16 @@
 {
-  "last_report_week": "2026-W50",
-  "last_check": "2026-12-12T09:00:23+08:00",
+  "last_report_week": "2026-W51",
+  "last_check": "2026-12-19T09:00:25+08:00",
   "last_repos": [
-    "magnitudedev/magnitude",
-    "jesdga95/basalt",
-    "thesysdev/openui",
-    "Niko1221/Strata",
-    "andrewyng/openworker",
-    "VoltAgent/awesome-design-md",
     "BitterSecurity/Decepticon",
-    "jundot/omlx",
-    "Infisical/infisical",
-    "langbot-app/LangBot"
+    "twobirdsfly/Hentai-Park",
+    "mksglu/context-mode",
+    "openai/plugins",
+    "langbot-app/LangBot",
+    "Ray-lea/Argus",
+    "zed-industries/gpui",
+    "shanraisshan/claude-code-best-practice",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "magnitudedev/magnitude"
   ]
 }
