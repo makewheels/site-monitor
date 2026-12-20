@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-21",
+ "report_id": "2026-12-21-b0c0d2e33f",
+ "created_at": "2026-12-21T05:30:39",
+ "exported_at": "2026-12-21T05:30:43+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-21\n\n# 🔥 GitHub Trending\n\n2026-12-21\n\n发现 2 个新项目（共 5 个项目）:\n\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**HiveForensics-AI/knolo-core**\n  open framework AI 智能体 使用 to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mo\n  🔗 https://github.com/HiveForensics-AI/knolo-core\n\n---\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**🆕 ag-ui-protocol/ag-ui**\n  AG-UI: the 智能体-User Interaction Protocol. Bring 智能体 into 前端 Applications.\n  🔗 https://github.com/ag-ui-protocol/ag-ui\n\n---\n**🆕 1jehuang/jcode**\n  高性能 coding 智能体 harness written in Rust, built for heavy multi-智能体 dev 工作流\n  🔗 https://github.com/1jehuang/jcode\n\n## 2026-12-21 Anthropic Engineering\n\n今日无新文章\n\n## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 业务价值落地 30 问](https://time.geekbang.org/column/intro/101224901)",
+ "item_count": 3,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-21 发现 2 个新项目（共 5 个项目）: google/GNM open ecosystem of parametric human...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-21\n\n发现 2 个新项目（共 5 个项目）:\n\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**HiveForensics-AI/knolo-core**\n  open framework AI 智能体 使用 to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mo\n  🔗 https://github.com/HiveForensics-AI/knolo-core\n\n---\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**🆕 ag-ui-protocol/ag-ui**\n  AG-UI: the 智能体-User Interaction Protocol. Bring 智能体 into 前端 Applications.\n  🔗 https://github.com/ag-ui-protocol/ag-ui\n\n---\n**🆕 1jehuang/jcode**\n  高性能 coding 智能体 harness written in Rust, built for heavy multi-智能体 dev 工作流\n  🔗 https://github.com/1jehuang/jcode",
+   "links": [
+    {
+     "title": "google/GNM",
+     "url": "https://github.com/google/GNM"
+    },
+    {
+     "title": "HiveForensics-AI/knolo-core",
+     "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+     "title": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+     "title": "ag-ui-protocol/ag-ui",
+     "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
+     "title": "1jehuang/jcode",
+     "url": "https://github.com/1jehuang/jcode"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-21 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-21 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  },
+  {
+   "topic": "geekbang_ai_courses",
+   "topic_name": "极客时间人工智能体系课",
+   "title": "极客时间人工智能体系课",
+   "status": "content",
+   "summary": "极客时间人工智能体系课 发现 1 门新课 [AI 业务价值落地 30 问](https://time.geekbang.org/column/intro/101224901)",
+   "body": "## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 业务价值落地 30 问](https://time.geekbang.org/column/intro/101224901)",
+   "links": [
+    {
+     "title": "AI 业务价值落地 30 问",
+     "url": "https://time.geekbang.org/column/intro/101224901"
+    }
+   ]
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-21T05:30:43+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 2
+  }
+ ]
+}

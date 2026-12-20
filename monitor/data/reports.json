@@ -11831,5 +11831,52 @@
     "content_item_count": 2,
     "updated_at": "2026-12-20T05:30:37",
     "created_at": "2026-12-20T05:30:37"
+  },
+  {
+    "report_id": "2026-12-21-b0c0d2e33f",
+    "date": "2026-12-21",
+    "title": "每日 AI 监控汇总 — 2026-12-21",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-21\n\n# 🔥 GitHub Trending\n\n2026-12-21\n\n发现 2 个新项目（共 5 个项目）:\n\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**HiveForensics-AI/knolo-core**\n  open framework AI 智能体 使用 to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mo\n  🔗 https://github.com/HiveForensics-AI/knolo-core\n\n---\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**🆕 ag-ui-protocol/ag-ui**\n  AG-UI: the 智能体-User Interaction Protocol. Bring 智能体 into 前端 Applications.\n  🔗 https://github.com/ag-ui-protocol/ag-ui\n\n---\n**🆕 1jehuang/jcode**\n  高性能 coding 智能体 harness written in Rust, built for heavy multi-智能体 dev 工作流\n  🔗 https://github.com/1jehuang/jcode\n\n## 2026-12-21 Anthropic Engineering\n\n今日无新文章\n\n## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 业务价值落地 30 问](https://time.geekbang.org/column/intro/101224901)",
+    "generated_at": "2026-12-21T05:30:39",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 3,
+    "content_count": 6,
+    "content_item_count": 2,
+    "updated_at": "2026-12-21T05:30:39",
+    "created_at": "2026-12-21T05:30:39"
   }
 ]
