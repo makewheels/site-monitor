@@ -45528,5 +45528,106 @@
     "date": "2026-12-21",
     "created_at": "2026-12-21T05:30:39",
     "entry_count": 1
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-22 发现 3 个新项目（共 5 个项目）: Leonxlnx/cinetic Cinematic launch films、motion...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-22\n\n发现 3 个新项目（共 5 个项目）:\n\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 openhackai/OpenHack**\n  #1 开源 Pentest Harness\n  🔗 https://github.com/openhackai/OpenHack\n\n---\n**🆕 debpalash/VoiceStudio**\n  VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook\n  🔗 https://github.com/debpalash/VoiceStudio\n\n---\n**🆕 fastrepl/anarlog**\n  Open-source, local-first AI notepad for private meetings. 机器人-free, local SQLite, BYOK & native Rust/GPUI 的替代品 Granola.\n  🔗 https://github.com/fastrepl/anarlog",
+    "links": [
+      {
+        "title": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "title": "google/GNM",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "title": "openhackai/OpenHack",
+        "url": "https://github.com/openhackai/OpenHack"
+      },
+      {
+        "title": "debpalash/VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio"
+      },
+      {
+        "title": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "Leonxlnx/cinetic",
+        "title": "Leonxlnx/cinetic",
+        "summary": "Cinematic launch films and motion design from code, directed by your coding agent.。",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "intro_url": "",
+        "source_url": "https://github.com/Leonxlnx/cinetic",
+        "project_intro": {}
+      },
+      {
+        "full_name": "google/GNM",
+        "title": "google/GNM",
+        "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.。",
+        "url": "https://github.com/google/GNM",
+        "intro_url": "",
+        "source_url": "https://github.com/google/GNM",
+        "project_intro": {}
+      },
+      {
+        "full_name": "openhackai/OpenHack",
+        "title": "openhackai/OpenHack",
+        "summary": "The #1 Open Source Pentest Harness。",
+        "url": "https://github.com/openhackai/OpenHack",
+        "intro_url": "",
+        "source_url": "https://github.com/openhackai/OpenHack",
+        "project_intro": {}
+      },
+      {
+        "full_name": "debpalash/VoiceStudio",
+        "title": "debpalash/VoiceStudio",
+        "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "intro_url": "",
+        "source_url": "https://github.com/debpalash/VoiceStudio",
+        "project_intro": {}
+      },
+      {
+        "full_name": "fastrepl/anarlog",
+        "title": "fastrepl/anarlog",
+        "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative t…",
+        "url": "https://github.com/fastrepl/anarlog",
+        "intro_url": "",
+        "source_url": "https://github.com/fastrepl/anarlog",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-22-88afff300e",
+    "item_id": "2026-12-22-88afff300e:github_trending",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T05:30:39",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-22 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-22 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-22-88afff300e",
+    "item_id": "2026-12-22-88afff300e:anthropic_engineering",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T05:30:39",
+    "entry_count": 0
   }
 ]

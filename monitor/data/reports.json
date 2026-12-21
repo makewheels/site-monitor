@@ -11878,5 +11878,52 @@
     "content_item_count": 2,
     "updated_at": "2026-12-21T05:30:39",
     "created_at": "2026-12-21T05:30:39"
+  },
+  {
+    "report_id": "2026-12-22-88afff300e",
+    "date": "2026-12-22",
+    "title": "每日 AI 监控汇总 — 2026-12-22",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-22\n\n# 🔥 GitHub Trending\n\n2026-12-22\n\n发现 3 个新项目（共 5 个项目）:\n\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 openhackai/OpenHack**\n  #1 开源 Pentest Harness\n  🔗 https://github.com/openhackai/OpenHack\n\n---\n**🆕 debpalash/VoiceStudio**\n  VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook\n  🔗 https://github.com/debpalash/VoiceStudio\n\n---\n**🆕 fastrepl/anarlog**\n  Open-source, local-first AI notepad for private meetings. 机器人-free, local SQLite, BYOK & native Rust/GPUI 的替代品 Granola.\n  🔗 https://github.com/fastrepl/anarlog\n\n## 2026-12-22 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-22T05:30:39",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-22T05:30:39",
+    "created_at": "2026-12-22T05:30:39"
   }
 ]

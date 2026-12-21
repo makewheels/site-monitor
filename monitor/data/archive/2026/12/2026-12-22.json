@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-22",
+ "report_id": "2026-12-22-88afff300e",
+ "created_at": "2026-12-22T05:30:39",
+ "exported_at": "2026-12-22T05:30:40+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-22\n\n# 🔥 GitHub Trending\n\n2026-12-22\n\n发现 3 个新项目（共 5 个项目）:\n\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 openhackai/OpenHack**\n  #1 开源 Pentest Harness\n  🔗 https://github.com/openhackai/OpenHack\n\n---\n**🆕 debpalash/VoiceStudio**\n  VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook\n  🔗 https://github.com/debpalash/VoiceStudio\n\n---\n**🆕 fastrepl/anarlog**\n  Open-source, local-first AI notepad for private meetings. 机器人-free, local SQLite, BYOK & native Rust/GPUI 的替代品 Granola.\n  🔗 https://github.com/fastrepl/anarlog\n\n## 2026-12-22 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-22 发现 3 个新项目（共 5 个项目）: Leonxlnx/cinetic Cinematic launch films、motion...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-22\n\n发现 3 个新项目（共 5 个项目）:\n\n**Leonxlnx/cinetic**\n  Cinematic launch films、motion design from code, directed by your coding 智能体.\n  🔗 https://github.com/Leonxlnx/cinetic\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 openhackai/OpenHack**\n  #1 开源 Pentest Harness\n  🔗 https://github.com/openhackai/OpenHack\n\n---\n**🆕 debpalash/VoiceStudio**\n  VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook\n  🔗 https://github.com/debpalash/VoiceStudio\n\n---\n**🆕 fastrepl/anarlog**\n  Open-source, local-first AI notepad for private meetings. 机器人-free, local SQLite, BYOK & native Rust/GPUI 的替代品 Granola.\n  🔗 https://github.com/fastrepl/anarlog",
+   "links": [
+    {
+     "title": "Leonxlnx/cinetic",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+     "title": "google/GNM",
+     "url": "https://github.com/google/GNM"
+    },
+    {
+     "title": "openhackai/OpenHack",
+     "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+     "title": "debpalash/VoiceStudio",
+     "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+     "title": "fastrepl/anarlog",
+     "url": "https://github.com/fastrepl/anarlog"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-22 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-22 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-22T05:30:40+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
