@@ -11925,5 +11925,52 @@
     "content_item_count": 1,
     "updated_at": "2026-12-22T05:30:39",
     "created_at": "2026-12-22T05:30:39"
+  },
+  {
+    "report_id": "2026-12-23-2d12fdfa46",
+    "date": "2026-12-23",
+    "title": "每日 AI 监控汇总 — 2026-12-23",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-23\n\n# 🔥 GitHub Trending\n\n2026-12-23\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 deepseek-ai/3FS**\n  高性能 distributed file system designed to address the challenges of AI training、inference workloads.\n  🔗 https://github.com/deepseek-ai/3FS\n\n---\n**🆕 kalil0321/reverse-api-engineer**\n  Reverse engineer any website into a typed API 客户端. Works with Claude Code, Codex, Cursor、OpenCode.\n  🔗 https://github.com/kalil0321/reverse-api-engineer\n\n---\n**🆕 google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills\n\n## 2026-12-23 Anthropic Engineering\n\n今日无新文章\n\n[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)\n\n## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+    "generated_at": "2026-12-23T05:30:48",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 4,
+    "content_count": 7,
+    "content_item_count": 3,
+    "updated_at": "2026-12-23T05:30:48",
+    "created_at": "2026-12-23T05:30:48"
   }
 ]

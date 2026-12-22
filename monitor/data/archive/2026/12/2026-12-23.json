@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-23",
+ "report_id": "2026-12-23-2d12fdfa46",
+ "created_at": "2026-12-23T05:30:48",
+ "exported_at": "2026-12-23T05:30:52+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-23\n\n# 🔥 GitHub Trending\n\n2026-12-23\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 deepseek-ai/3FS**\n  高性能 distributed file system designed to address the challenges of AI training、inference workloads.\n  🔗 https://github.com/deepseek-ai/3FS\n\n---\n**🆕 kalil0321/reverse-api-engineer**\n  Reverse engineer any website into a typed API 客户端. Works with Claude Code, Codex, Cursor、OpenCode.\n  🔗 https://github.com/kalil0321/reverse-api-engineer\n\n---\n**🆕 google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills\n\n## 2026-12-23 Anthropic Engineering\n\n今日无新文章\n\n[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)\n\n## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+ "item_count": 4,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-23 发现 4 个新项目（共 5 个项目）: 🆕 NVIDIA/NOCA NVIDIA Open Computer 智能体 (NOCA):...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-23\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 deepseek-ai/3FS**\n  高性能 distributed file system designed to address the challenges of AI training、inference workloads.\n  🔗 https://github.com/deepseek-ai/3FS\n\n---\n**🆕 kalil0321/reverse-api-engineer**\n  Reverse engineer any website into a typed API 客户端. Works with Claude Code, Codex, Cursor、OpenCode.\n  🔗 https://github.com/kalil0321/reverse-api-engineer\n\n---\n**🆕 google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills",
+   "links": [
+    {
+     "title": "NVIDIA/NOCA",
+     "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+     "title": "google/GNM",
+     "url": "https://github.com/google/GNM"
+    },
+    {
+     "title": "deepseek-ai/3FS",
+     "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+     "title": "kalil0321/reverse-api-engineer",
+     "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+     "title": "google/skills",
+     "url": "https://github.com/google/skills"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-23 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-23 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  },
+  {
+   "topic": "claude_articles",
+   "topic_name": "Claude Articles",
+   "title": "Claude Articles",
+   "status": "content",
+   "summary": "[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/...",
+   "body": "[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)",
+   "links": [
+    {
+     "title": "Turn ideas into physical objects with Claude 3D Builds",
+     "url": "https://claude.com/resources/articles/claude-3d-builds"
+    }
+   ]
+  },
+  {
+   "topic": "geekbang_ai_courses",
+   "topic_name": "极客时间人工智能体系课",
+   "title": "极客时间人工智能体系课",
+   "status": "content",
+   "summary": "极客时间人工智能体系课 发现 1 门新课 [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+   "body": "## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+   "links": [
+    {
+     "title": "AI 网关工作原理与实践",
+     "url": "https://time.geekbang.org/column/intro/101225101"
+    }
+   ]
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-23T05:30:51+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 2
+  }
+ ]
+}

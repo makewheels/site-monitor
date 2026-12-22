@@ -45629,5 +45629,160 @@
     "date": "2026-12-22",
     "created_at": "2026-12-22T05:30:39",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-23 发现 4 个新项目（共 5 个项目）: 🆕 NVIDIA/NOCA NVIDIA Open Computer 智能体 (NOCA):...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-23\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**google/GNM**\n  open ecosystem of parametric human 模型、perception stacks, starting with GNM Head.\n  🔗 https://github.com/google/GNM\n\n---\n**🆕 deepseek-ai/3FS**\n  高性能 distributed file system designed to address the challenges of AI training、inference workloads.\n  🔗 https://github.com/deepseek-ai/3FS\n\n---\n**🆕 kalil0321/reverse-api-engineer**\n  Reverse engineer any website into a typed API 客户端. Works with Claude Code, Codex, Cursor、OpenCode.\n  🔗 https://github.com/kalil0321/reverse-api-engineer\n\n---\n**🆕 google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills",
+    "links": [
+      {
+        "title": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA"
+      },
+      {
+        "title": "google/GNM",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "title": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS"
+      },
+      {
+        "title": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+      },
+      {
+        "title": "google/skills",
+        "url": "https://github.com/google/skills"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "NVIDIA/NOCA",
+        "title": "NVIDIA/NOCA",
+        "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolate…",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "intro_url": "",
+        "source_url": "https://github.com/NVIDIA/NOCA",
+        "project_intro": {}
+      },
+      {
+        "full_name": "google/GNM",
+        "title": "google/GNM",
+        "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.。",
+        "url": "https://github.com/google/GNM",
+        "intro_url": "",
+        "source_url": "https://github.com/google/GNM",
+        "project_intro": {}
+      },
+      {
+        "full_name": "deepseek-ai/3FS",
+        "title": "deepseek-ai/3FS",
+        "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.。",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "intro_url": "",
+        "source_url": "https://github.com/deepseek-ai/3FS",
+        "project_intro": {}
+      },
+      {
+        "full_name": "kalil0321/reverse-api-engineer",
+        "title": "kalil0321/reverse-api-engineer",
+        "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.。",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "intro_url": "",
+        "source_url": "https://github.com/kalil0321/reverse-api-engineer",
+        "project_intro": {}
+      },
+      {
+        "full_name": "google/skills",
+        "title": "google/skills",
+        "summary": "Agent Skills for Google products and technologies。",
+        "url": "https://github.com/google/skills",
+        "intro_url": "",
+        "source_url": "https://github.com/google/skills",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-23-2d12fdfa46",
+    "item_id": "2026-12-23-2d12fdfa46:github_trending",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T05:30:48",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-23 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-23 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-23-2d12fdfa46",
+    "item_id": "2026-12-23-2d12fdfa46:anthropic_engineering",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T05:30:48",
+    "entry_count": 0
+  },
+  {
+    "topic": "claude_articles",
+    "topic_name": "Claude Articles",
+    "title": "Claude Articles",
+    "summary": "[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/...",
+    "body": "[Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)",
+    "links": [
+      {
+        "title": "Turn ideas into physical objects with Claude 3D Builds",
+        "url": "https://claude.com/resources/articles/claude-3d-builds"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Turn ideas into physical objects with Claude 3D Builds",
+        "url": "https://claude.com/resources/articles/claude-3d-builds"
+      }
+    ],
+    "status": "content",
+    "color": "#a35e24",
+    "order": 25,
+    "report_id": "2026-12-23-2d12fdfa46",
+    "item_id": "2026-12-23-2d12fdfa46:claude_articles",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T05:30:48",
+    "entry_count": 1
+  },
+  {
+    "topic": "geekbang_ai_courses",
+    "topic_name": "极客时间人工智能体系课",
+    "title": "极客时间人工智能体系课",
+    "summary": "极客时间人工智能体系课 发现 1 门新课 [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+    "body": "## 极客时间人工智能体系课\n发现 1 门新课\n\n- [AI 网关工作原理与实践](https://time.geekbang.org/column/intro/101225101)",
+    "links": [
+      {
+        "title": "AI 网关工作原理与实践",
+        "url": "https://time.geekbang.org/column/intro/101225101"
+      }
+    ],
+    "entries": [
+      {
+        "title": "AI 网关工作原理与实践",
+        "url": "https://time.geekbang.org/column/intro/101225101"
+      }
+    ],
+    "status": "content",
+    "color": "#de6512",
+    "order": 30,
+    "report_id": "2026-12-23-2d12fdfa46",
+    "item_id": "2026-12-23-2d12fdfa46:geekbang_ai_courses",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T05:30:48",
+    "entry_count": 1
   }
 ]
