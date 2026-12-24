@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-25",
+ "report_id": "2026-12-25-dae8dd6410",
+ "created_at": "2026-12-25T05:30:39",
+ "exported_at": "2026-12-25T05:30:41+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-25\n\n# 🔥 GitHub Trending\n\n2026-12-25\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 nextlevelbuilder/ui-ux-pro-max-skill**\n  AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n  🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n---\n**🆕 google-gemini/demolab**\n  Skills, prompts、脚本 使用 to 构建、reproduce Gemini 模型 demos\n  🔗 https://github.com/google-gemini/demolab\n\n---\n**google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills\n\n---\n**NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**🆕 earendil-works/pi**\n  AI 智能体 toolkit: unified LLM API, 智能体 loop, TUI, coding 智能体 CLI\n  🔗 https://github.com/earendil-works/pi\n\n## 2026-12-25 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-25 发现 3 个新项目（共 5 个项目）: 🆕 nextlevelbuilder/ui-ux-pro-max-skill AI skil...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-25\n\n发现 3 个新项目（共 5 个项目）:\n\n**🆕 nextlevelbuilder/ui-ux-pro-max-skill**\n  AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n  🔗 https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n\n---\n**🆕 google-gemini/demolab**\n  Skills, prompts、脚本 使用 to 构建、reproduce Gemini 模型 demos\n  🔗 https://github.com/google-gemini/demolab\n\n---\n**google/skills**\n  智能体 Skills for Google products、technologies\n  🔗 https://github.com/google/skills\n\n---\n**NVIDIA/NOCA**\n  NVIDIA Open Computer 智能体 (NOCA): a computer-使用 智能体、CLI for 桌面, 浏览器、终端 工作流 on isolated target machines.\n  🔗 https://github.com/NVIDIA/NOCA\n\n---\n**🆕 earendil-works/pi**\n  AI 智能体 toolkit: unified LLM API, 智能体 loop, TUI, coding 智能体 CLI\n  🔗 https://github.com/earendil-works/pi",
+   "links": [
+    {
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+     "title": "google-gemini/demolab",
+     "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+     "title": "google/skills",
+     "url": "https://github.com/google/skills"
+    },
+    {
+     "title": "NVIDIA/NOCA",
+     "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+     "title": "earendil-works/pi",
+     "url": "https://github.com/earendil-works/pi"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-25 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-25 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-25T05:30:41+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
