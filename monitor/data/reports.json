@@ -12066,5 +12066,52 @@
     "content_item_count": 1,
     "updated_at": "2026-12-25T05:30:39",
     "created_at": "2026-12-25T05:30:39"
+  },
+  {
+    "report_id": "2026-12-26-75125672a2",
+    "date": "2026-12-26",
+    "title": "每日 AI 监控汇总 — 2026-12-26",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-26\n\n# 🔥 GitHub Trending\n\n2026-12-26\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 Thysrael/Horizon**\n  📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**🆕 ccch1mneyyy/dsh-Go**\n  dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n  🔗 https://github.com/ccch1mneyyy/dsh-Go\n\n---\n**google-gemini/demolab**\n  Skills, prompts、脚本 使用 to 构建、reproduce Gemini 模型 demos\n  🔗 https://github.com/google-gemini/demolab\n\n---\n**🆕 alibaba/open-code-review**\n  安全, 快速, efficient, battle-tested at Alibaba's scale. Hybrid architecture 代码审查 tool: determiNISTic 流水线 + LLM 智能体, precise line-lev\n  🔗 https://github.com/alibaba/open-code-review\n\n---\n**🆕 mlflow/mlflow**\n  开源AI engineering platform for 智能体, LLMs、ML 模型. MLflow enables teams of all sizes to debug, evaluate, 监控器、optimize p\n  🔗 https://github.com/mlflow/mlflow\n\n## 2026-12-26 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-26T05:30:34",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-26T05:30:34",
+    "created_at": "2026-12-26T05:30:34"
   }
 ]

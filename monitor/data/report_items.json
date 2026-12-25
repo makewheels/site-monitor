@@ -45986,5 +45986,106 @@
     "date": "2026-12-25",
     "created_at": "2026-12-25T05:30:39",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-26 发现 4 个新项目（共 5 个项目）: 🆕 Thysrael/Horizon 📡 Your own AI-powered news...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-26\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 Thysrael/Horizon**\n  📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**🆕 ccch1mneyyy/dsh-Go**\n  dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n  🔗 https://github.com/ccch1mneyyy/dsh-Go\n\n---\n**google-gemini/demolab**\n  Skills, prompts、脚本 使用 to 构建、reproduce Gemini 模型 demos\n  🔗 https://github.com/google-gemini/demolab\n\n---\n**🆕 alibaba/open-code-review**\n  安全, 快速, efficient, battle-tested at Alibaba's scale. Hybrid architecture 代码审查 tool: determiNISTic 流水线 + LLM 智能体, precise line-lev\n  🔗 https://github.com/alibaba/open-code-review\n\n---\n**🆕 mlflow/mlflow**\n  开源AI engineering platform for 智能体, LLMs、ML 模型. MLflow enables teams of all sizes to debug, evaluate, 监控器、optimize p\n  🔗 https://github.com/mlflow/mlflow",
+    "links": [
+      {
+        "title": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "title": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go"
+      },
+      {
+        "title": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab"
+      },
+      {
+        "title": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review"
+      },
+      {
+        "title": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "Thysrael/Horizon",
+        "title": "Thysrael/Horizon",
+        "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达。",
+        "url": "https://github.com/Thysrael/Horizon",
+        "intro_url": "",
+        "source_url": "https://github.com/Thysrael/Horizon",
+        "project_intro": {}
+      },
+      {
+        "full_name": "ccch1mneyyy/dsh-Go",
+        "title": "ccch1mneyyy/dsh-Go",
+        "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "intro_url": "",
+        "source_url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "project_intro": {}
+      },
+      {
+        "full_name": "google-gemini/demolab",
+        "title": "google-gemini/demolab",
+        "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos。",
+        "url": "https://github.com/google-gemini/demolab",
+        "intro_url": "",
+        "source_url": "https://github.com/google-gemini/demolab",
+        "project_intro": {}
+      },
+      {
+        "full_name": "alibaba/open-code-review",
+        "title": "alibaba/open-code-review",
+        "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipeline…",
+        "url": "https://github.com/alibaba/open-code-review",
+        "intro_url": "",
+        "source_url": "https://github.com/alibaba/open-code-review",
+        "project_intro": {}
+      },
+      {
+        "full_name": "mlflow/mlflow",
+        "title": "mlflow/mlflow",
+        "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, ev…",
+        "url": "https://github.com/mlflow/mlflow",
+        "intro_url": "",
+        "source_url": "https://github.com/mlflow/mlflow",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-26-75125672a2",
+    "item_id": "2026-12-26-75125672a2:github_trending",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T05:30:34",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-26 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-26 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-26-75125672a2",
+    "item_id": "2026-12-26-75125672a2:anthropic_engineering",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T05:30:34",
+    "entry_count": 0
   }
 ]
