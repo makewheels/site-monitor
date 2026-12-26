@@ -2277,5 +2277,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "f9c15692-3ece-4b83-a8d6-4d6c56ba3c43",
+    "batch_id": "9df5b45d-4458-44a0-ab2c-098e91a8e3ba",
+    "delivered_at": "2026-12-26T09:00:31+08:00",
+    "source": "weekly_trending",
+    "report_id": "weekly-2026-W52",
+    "report_date": "2026-12-26",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 1,
+    "entry_count": 10
   }
 ]
