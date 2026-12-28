@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-29",
+ "report_id": "2026-12-29-c62ed26d64",
+ "created_at": "2026-12-29T05:30:34",
+ "exported_at": "2026-12-29T05:30:36+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2026-12-29\n\n# 🔥 GitHub Trending\n\n2026-12-29\n\n发现 3 个新项目（共 5 个项目）:\n\n**0x0funky/agent-sprite-forge**\n  智能体 skills that turn a request into 2D game art: characters, moves, maps、now whole games you can play in the 浏览器.\n  🔗 https://github.com/0x0funky/agent-sprite-forge\n\n---\n**Thysrael/Horizon**\n  📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**🆕 thisnick/agent-wechat**\n  开源WeChat 客户端 alternative for 桌面, CLI, API & AI 智能体 (OpenClaw) · 开源微信客户端\n  🔗 https://github.com/thisnick/agent-wechat\n\n---\n**🆕 BitterSecurity/Decepticon**\n  Autonomous 破解智能体 for Red Team\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**🆕 NVIDIA/warp**\n  Python 的框架 GPU-accelerated simulation, robotics、机器学习.\n  🔗 https://github.com/NVIDIA/warp\n\n## 2026-12-29 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2026-12-29 发现 3 个新项目（共 5 个项目）: 0x0funky/agent-sprite-forge 智能体 skills that tu...",
+   "body": "# 🔥 GitHub Trending\n\n2026-12-29\n\n发现 3 个新项目（共 5 个项目）:\n\n**0x0funky/agent-sprite-forge**\n  智能体 skills that turn a request into 2D game art: characters, moves, maps、now whole games you can play in the 浏览器.\n  🔗 https://github.com/0x0funky/agent-sprite-forge\n\n---\n**Thysrael/Horizon**\n  📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**🆕 thisnick/agent-wechat**\n  开源WeChat 客户端 alternative for 桌面, CLI, API & AI 智能体 (OpenClaw) · 开源微信客户端\n  🔗 https://github.com/thisnick/agent-wechat\n\n---\n**🆕 BitterSecurity/Decepticon**\n  Autonomous 破解智能体 for Red Team\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**🆕 NVIDIA/warp**\n  Python 的框架 GPU-accelerated simulation, robotics、机器学习.\n  🔗 https://github.com/NVIDIA/warp",
+   "links": [
+    {
+     "title": "0x0funky/agent-sprite-forge",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+     "title": "Thysrael/Horizon",
+     "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+     "title": "thisnick/agent-wechat",
+     "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+     "title": "BitterSecurity/Decepticon",
+     "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+     "title": "NVIDIA/warp",
+     "url": "https://github.com/NVIDIA/warp"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2026-12-29 Anthropic Engineering 今日无新文章",
+   "body": "## 2026-12-29 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2026-12-29T05:30:36+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}

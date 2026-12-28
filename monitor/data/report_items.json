@@ -46289,5 +46289,106 @@
     "date": "2026-12-28",
     "created_at": "2026-12-28T05:30:38",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-29 发现 3 个新项目（共 5 个项目）: 0x0funky/agent-sprite-forge 智能体 skills that tu...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-29\n\n发现 3 个新项目（共 5 个项目）:\n\n**0x0funky/agent-sprite-forge**\n  智能体 skills that turn a request into 2D game art: characters, moves, maps、now whole games you can play in the 浏览器.\n  🔗 https://github.com/0x0funky/agent-sprite-forge\n\n---\n**Thysrael/Horizon**\n  📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**🆕 thisnick/agent-wechat**\n  开源WeChat 客户端 alternative for 桌面, CLI, API & AI 智能体 (OpenClaw) · 开源微信客户端\n  🔗 https://github.com/thisnick/agent-wechat\n\n---\n**🆕 BitterSecurity/Decepticon**\n  Autonomous 破解智能体 for Red Team\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**🆕 NVIDIA/warp**\n  Python 的框架 GPU-accelerated simulation, robotics、机器学习.\n  🔗 https://github.com/NVIDIA/warp",
+    "links": [
+      {
+        "title": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "title": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "title": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      {
+        "title": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "title": "NVIDIA/warp",
+        "url": "https://github.com/NVIDIA/warp"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "title": "0x0funky/agent-sprite-forge",
+        "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the bro…",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "intro_url": "",
+        "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "project_intro": {}
+      },
+      {
+        "full_name": "Thysrael/Horizon",
+        "title": "Thysrael/Horizon",
+        "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达。",
+        "url": "https://github.com/Thysrael/Horizon",
+        "intro_url": "",
+        "source_url": "https://github.com/Thysrael/Horizon",
+        "project_intro": {}
+      },
+      {
+        "full_name": "thisnick/agent-wechat",
+        "title": "thisnick/agent-wechat",
+        "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端。",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "intro_url": "",
+        "source_url": "https://github.com/thisnick/agent-wechat",
+        "project_intro": {}
+      },
+      {
+        "full_name": "BitterSecurity/Decepticon",
+        "title": "BitterSecurity/Decepticon",
+        "summary": "Autonomous Hacking Agent for Red Team。",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "intro_url": "",
+        "source_url": "https://github.com/BitterSecurity/Decepticon",
+        "project_intro": {}
+      },
+      {
+        "full_name": "NVIDIA/warp",
+        "title": "NVIDIA/warp",
+        "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.。",
+        "url": "https://github.com/NVIDIA/warp",
+        "intro_url": "",
+        "source_url": "https://github.com/NVIDIA/warp",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-29-c62ed26d64",
+    "item_id": "2026-12-29-c62ed26d64:github_trending",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T05:30:34",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-29 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-29 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-29-c62ed26d64",
+    "item_id": "2026-12-29-c62ed26d64:anthropic_engineering",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T05:30:34",
+    "entry_count": 0
   }
 ]
