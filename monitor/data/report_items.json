@@ -46390,5 +46390,106 @@
     "date": "2026-12-29",
     "created_at": "2026-12-29T05:30:34",
     "entry_count": 0
+  },
+  {
+    "topic": "github_trending",
+    "topic_name": "GitHub Trending",
+    "title": "GitHub Trending",
+    "summary": "🔥 GitHub Trending 2026-12-30 发现 1 个新项目（共 5 个项目）: 0x0funky/agent-sprite-forge 智能体 skills that tu...",
+    "body": "# 🔥 GitHub Trending\n\n2026-12-30\n\n发现 1 个新项目（共 5 个项目）:\n\n**0x0funky/agent-sprite-forge**\n  智能体 skills that turn a request into 2D game art: characters, moves, maps、now whole games you can play in the 浏览器.\n  🔗 https://github.com/0x0funky/agent-sprite-forge\n\n---\n**BitterSecurity/Decepticon**\n  Autonomous 破解智能体 for Red Team\n  🔗 https://github.com/BitterSecurity/Decepticon\n\n---\n**Thysrael/Horizon**\n  📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达\n  🔗 https://github.com/Thysrael/Horizon\n\n---\n**thisnick/agent-wechat**\n  开源WeChat 客户端 alternative for 桌面, CLI, API & AI 智能体 (OpenClaw) · 开源微信客户端\n  🔗 https://github.com/thisnick/agent-wechat\n\n---\n**🆕 shinyobjectz/raea**\n  Render Anything 引擎: tell your AI what to make. Videos, motion graphics, 3D、games as React、TypeScript, rendered on your own GPU. Rust + Bev\n  🔗 https://github.com/shinyobjectz/raea",
+    "links": [
+      {
+        "title": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "title": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      {
+        "title": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "title": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat"
+      },
+      {
+        "title": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea"
+      }
+    ],
+    "entries": [
+      {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "title": "0x0funky/agent-sprite-forge",
+        "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the bro…",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "intro_url": "",
+        "source_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "project_intro": {}
+      },
+      {
+        "full_name": "BitterSecurity/Decepticon",
+        "title": "BitterSecurity/Decepticon",
+        "summary": "Autonomous Hacking Agent for Red Team。",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "intro_url": "",
+        "source_url": "https://github.com/BitterSecurity/Decepticon",
+        "project_intro": {}
+      },
+      {
+        "full_name": "Thysrael/Horizon",
+        "title": "Thysrael/Horizon",
+        "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达。",
+        "url": "https://github.com/Thysrael/Horizon",
+        "intro_url": "",
+        "source_url": "https://github.com/Thysrael/Horizon",
+        "project_intro": {}
+      },
+      {
+        "full_name": "thisnick/agent-wechat",
+        "title": "thisnick/agent-wechat",
+        "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端。",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "intro_url": "",
+        "source_url": "https://github.com/thisnick/agent-wechat",
+        "project_intro": {}
+      },
+      {
+        "full_name": "shinyobjectz/raea",
+        "title": "shinyobjectz/raea",
+        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rende…",
+        "url": "https://github.com/shinyobjectz/raea",
+        "intro_url": "",
+        "source_url": "https://github.com/shinyobjectz/raea",
+        "project_intro": {}
+      }
+    ],
+    "status": "content",
+    "color": "#24292f",
+    "order": 10,
+    "report_id": "2026-12-30-705a522836",
+    "item_id": "2026-12-30-705a522836:github_trending",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T05:30:37",
+    "entry_count": 5
+  },
+  {
+    "topic": "anthropic_engineering",
+    "topic_name": "Anthropic Engineering",
+    "title": "Anthropic Engineering",
+    "summary": "2026-12-30 Anthropic Engineering 今日无新文章",
+    "body": "## 2026-12-30 Anthropic Engineering\n\n今日无新文章",
+    "links": [],
+    "entries": [],
+    "status": "no_update",
+    "color": "#a35e24",
+    "order": 20,
+    "report_id": "2026-12-30-705a522836",
+    "item_id": "2026-12-30-705a522836:anthropic_engineering",
+    "date": "2026-12-30",
+    "created_at": "2026-12-30T05:30:37",
+    "entry_count": 0
   }
 ]
