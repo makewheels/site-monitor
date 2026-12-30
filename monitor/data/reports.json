@@ -12301,5 +12301,52 @@
     "content_item_count": 1,
     "updated_at": "2026-12-30T05:30:37",
     "created_at": "2026-12-30T05:30:37"
+  },
+  {
+    "report_id": "2026-12-31-646790266f",
+    "date": "2026-12-31",
+    "title": "每日 AI 监控汇总 — 2026-12-31",
+    "full_text": "📊 **每日 AI 监控汇总** — 2026-12-31\n\n# 🔥 GitHub Trending\n\n2026-12-31\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 cursor/plugins**\n  Cursor 插件 specification、official 插件\n  🔗 https://github.com/cursor/plugins\n\n---\n**0x0funky/agent-sprite-forge**\n  智能体 skills that turn a request into 2D game art: characters, moves, maps、now whole games you can play in the 浏览器.\n  🔗 https://github.com/0x0funky/agent-sprite-forge\n\n---\n**🆕 mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n---\n**🆕 OpenBMB/VoxCPM**\n  VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design、True-to-Life Cloning\n  🔗 https://github.com/OpenBMB/VoxCPM\n\n---\n**🆕 pbakaus/impeccable**\n  design vocabulary for your coding 智能体. Steer with polish、bolder, review with critique、audit, catch AI slop before it ships.\n  🔗 https://github.com/pbakaus/impeccable\n\n## 2026-12-31 Anthropic Engineering\n\n今日无新文章",
+    "generated_at": "2026-12-31T05:30:39",
+    "topics": [
+      {
+        "key": "github_trending",
+        "name": "GitHub Trending",
+        "color": "#24292f",
+        "order": 10
+      },
+      {
+        "key": "anthropic_engineering",
+        "name": "Anthropic Engineering",
+        "color": "#a35e24",
+        "order": 20
+      },
+      {
+        "key": "claude_articles",
+        "name": "Claude Articles",
+        "color": "#a35e24",
+        "order": 25
+      },
+      {
+        "key": "geekbang_ai_courses",
+        "name": "极客时间人工智能体系课",
+        "color": "#de6512",
+        "order": 30
+      }
+    ],
+    "ai_enrichment": {
+      "status": "no_new_articles",
+      "operations": [
+        "title_translation",
+        "article_summary"
+      ],
+      "requested_count": 0,
+      "enriched_count": 0
+    },
+    "item_count": 2,
+    "content_count": 5,
+    "content_item_count": 1,
+    "updated_at": "2026-12-31T05:30:39",
+    "created_at": "2026-12-31T05:30:39"
   }
 ]
