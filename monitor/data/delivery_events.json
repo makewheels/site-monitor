@@ -2368,5 +2368,18 @@
     "message_count": 1,
     "item_count": 2,
     "entry_count": 5
+  },
+  {
+    "event_id": "f4a7139b-b592-4e0a-abab-425ed9cf8cfa",
+    "batch_id": "7f174424-2ac3-44ed-b2c3-0a0fd5a36520",
+    "delivered_at": "2027-01-02T05:30:33+08:00",
+    "source": "daily_summary",
+    "report_id": "2027-01-02-0ff00de48e",
+    "report_date": "2027-01-02",
+    "provider": "feishu",
+    "status": "success",
+    "message_count": 1,
+    "item_count": 2,
+    "entry_count": 5
   }
 ]

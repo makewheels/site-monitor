@@ -1,0 +1,58 @@
+{
+ "date": "2027-01-02",
+ "report_id": "2027-01-02-0ff00de48e",
+ "created_at": "2027-01-02T05:30:31",
+ "exported_at": "2027-01-02T05:30:33+0800",
+ "full_text": "📊 **每日 AI 监控汇总** — 2027-01-02\n\n# 🔥 GitHub Trending\n\n2027-01-02\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 physicsdolphin/nv-uefi-unlocker**\n  UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) 在Windows上 Linux Hackintosh、all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/W\n  🔗 https://github.com/physicsdolphin/nv-uefi-unlocker\n\n---\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n---\n**🆕 firecrawl/firecrawl**\n  Firecrawl is the knowledge 基础设施 to make your 智能体 smarter. It connects your 智能体 to the web、to Alexandria, our library of everythin\n  🔗 https://github.com/firecrawl/firecrawl\n\n---\n**🆕 t8y2/motty**\n  SSH, SFTP, port forwarding, VNC/RDP, AI assistant、MCP in one native window — Go 桌面 应用 on Viva, no webview. Also 运行 in a 浏览器 via Docker\n  🔗 https://github.com/t8y2/motty\n\n---\n**🆕 AlexsJones/llmfit**\n  Hundreds of 模型 & providers. One command to find what 运行 on your hardware.\n  🔗 https://github.com/AlexsJones/llmfit\n\n## 2027-01-02 Anthropic Engineering\n\n今日无新文章",
+ "item_count": 2,
+ "same_day_reports": [],
+ "items": [
+  {
+   "topic": "github_trending",
+   "topic_name": "GitHub Trending",
+   "title": "GitHub Trending",
+   "status": "content",
+   "summary": "🔥 GitHub Trending 2027-01-02 发现 4 个新项目（共 5 个项目）: 🆕 physicsdolphin/nv-uefi-unlocker UEFI pre-dri...",
+   "body": "# 🔥 GitHub Trending\n\n2027-01-02\n\n发现 4 个新项目（共 5 个项目）:\n\n**🆕 physicsdolphin/nv-uefi-unlocker**\n  UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) 在Windows上 Linux Hackintosh、all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/W\n  🔗 https://github.com/physicsdolphin/nv-uefi-unlocker\n\n---\n**mattpocock/skills**\n  Skills for Real Engineers. Straight from my .智能体 directory.\n  🔗 https://github.com/mattpocock/skills\n\n---\n**🆕 firecrawl/firecrawl**\n  Firecrawl is the knowledge 基础设施 to make your 智能体 smarter. It connects your 智能体 to the web、to Alexandria, our library of everythin\n  🔗 https://github.com/firecrawl/firecrawl\n\n---\n**🆕 t8y2/motty**\n  SSH, SFTP, port forwarding, VNC/RDP, AI assistant、MCP in one native window — Go 桌面 应用 on Viva, no webview. Also 运行 in a 浏览器 via Docker\n  🔗 https://github.com/t8y2/motty\n\n---\n**🆕 AlexsJones/llmfit**\n  Hundreds of 模型 & providers. One command to find what 运行 on your hardware.\n  🔗 https://github.com/AlexsJones/llmfit",
+   "links": [
+    {
+     "title": "physicsdolphin/nv-uefi-unlocker",
+     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+     "title": "t8y2/motty",
+     "url": "https://github.com/t8y2/motty"
+    },
+    {
+     "title": "AlexsJones/llmfit",
+     "url": "https://github.com/AlexsJones/llmfit"
+    }
+   ]
+  },
+  {
+   "topic": "anthropic_engineering",
+   "topic_name": "Anthropic Engineering",
+   "title": "Anthropic Engineering",
+   "status": "no_update",
+   "summary": "2027-01-02 Anthropic Engineering 今日无新文章",
+   "body": "## 2027-01-02 Anthropic Engineering\n\n今日无新文章",
+   "links": []
+  }
+ ],
+ "deliveries": [
+  {
+   "delivered_at": "2027-01-02T05:30:33+08:00",
+   "provider": "feishu",
+   "status": "success",
+   "message_count": 1
+  }
+ ]
+}
