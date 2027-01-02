@@ -1,16 +1,16 @@
 {
-  "last_report_week": "2026-W52",
-  "last_check": "2026-12-26T09:00:27+08:00",
+  "last_report_week": "2026-W53",
+  "last_check": "2027-01-02T09:00:22+08:00",
   "last_repos": [
-    "Leonxlnx/cinetic",
-    "deepseek-ai/3FS",
+    "0x0funky/agent-sprite-forge",
+    "Thysrael/Horizon",
+    "opendatalab/MinerU",
     "kalil0321/reverse-api-engineer",
-    "fastrepl/anarlog",
-    "shanraisshan/claude-code-best-practice",
-    "NVIDIA/garak",
-    "HKUDS/Vibe-Trading",
-    "Ray-lea/Argus",
-    "immich-app/immich",
-    "anomalyco/rune"
+    "BitterSecurity/Decepticon",
+    "Panniantong/Agent-Reach",
+    "anhao/ai-pose-gallery-zh",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "shinyobjectz/raea",
+    "sergebulaev/linkedin-skills"
   ]
 }
